@@ -1,0 +1,46 @@
+{
+  "_about": "Global tuning values. Times are written HHMM (930 = 9:30 AM, 2600 = 2:00 AM the next morning).",
+  "game_title": "Fernhollow",
+  "town_name": "Fernhollow",
+  "default_player_name": "Robin",
+  "default_farm_name": "Hallo Farm",
+  "weather_chances": {"sunny": 0.5, "cloudy": 0.25, "rainy": 0.2, "storm": 0.05},
+  "debris_cap": 14,
+
+  "seasons": [
+    {"name": "Spring", "tint": "#ffffff"},
+    {"name": "Autumn", "tint": "#ffcf96"}
+  ],
+  "days_per_season": 14,
+  "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "weekdays_long": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+
+  "day_start": 600,
+  "pass_out": 2600,
+  "seconds_per_game_minute": 0.7,
+  "dusk_start": 1800,
+  "night_full": 2100,
+  "night_color": "#6672b8",
+
+  "start_money": 500,
+  "max_energy": 100,
+  "energy_cost": {"hoe": [4, 3, 2], "watering_can": [3, 2, 1], "plant": 1, "harvest": 1},
+  "sleep_energy_late": 80,
+  "pass_out_energy": 50,
+  "pass_out_money_loss": 0.1,
+  "pass_out_money_loss_max": 500,
+
+  "start_items": [["hoe", 1], ["watering_can", 1], ["hand", 1], ["radish_seeds", 6]],
+
+  "friendship": {
+    "points_per_heart": 100,
+    "max_hearts": 10,
+    "talk": 12,
+    "gift": {"loved": 80, "liked": 45, "neutral": 20, "disliked": -40},
+    "birthday_multiplier": 3
+  },
+
+  "player_speed": 72,
+  "npc_speed": 40,
+  "debug_keys": true
+}

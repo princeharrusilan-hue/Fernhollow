@@ -1,0 +1,481 @@
+{
+	"animals": {
+		"state": {
+			"farm_biscuit": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "truffle"
+			},
+			"farm_clover": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "milk"
+			},
+			"farm_daisy": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "milk"
+			},
+			"farm_nimbus": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "wool"
+			},
+			"farm_nutmeg": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "egg"
+			},
+			"farm_pepper": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "egg"
+			},
+			"farm_puff": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "wool"
+			},
+			"farm_sage": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "egg"
+			},
+			"farm_truffles": {
+				"cared": true,
+				"days": 0.0,
+				"petted": false,
+				"points": 200.0,
+				"ready": "truffle"
+			}
+		}
+	},
+	"checkpoint_start": {
+		"map": "town",
+		"minutes": 600,
+		"spawn": "river_stump"
+	},
+	"clock": {
+		"day": 8.0,
+		"season": 1.0,
+		"year": 1.0
+	},
+	"farm": {
+		"bin": [],
+		"debris": {},
+		"tiles": {
+			"14,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"14,15": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"15,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"15,15": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"16,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"17,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"18,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"19,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"20,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"21,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"22,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"23,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"24,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"25,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"26,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"27,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"30,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"31,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"32,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"33,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"34,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"35,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"36,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"37,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"38,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"39,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"40,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			},
+			"41,14": {
+				"crop": "wheat",
+				"growth": 1.0,
+				"tilled": true,
+				"watered": true
+			},
+			"42,14": {
+				"crop": "wheat",
+				"growth": 2.0,
+				"tilled": true,
+				"watered": true
+			},
+			"43,14": {
+				"crop": "wheat",
+				"growth": 0.0,
+				"tilled": true,
+				"watered": true
+			}
+		}
+	},
+	"game": {
+		"appearance": {
+			"hair": "bowl",
+			"hair_col": "#6b4330",
+			"pants_col": "#334069",
+			"shirt_col": "#c63344"
+		},
+		"energy": 110.0,
+		"farm_name": "Hallo Farm",
+		"flags": {
+			"festival_scene_done": true,
+			"partner_wren": true
+		},
+		"max_energy": 110.0,
+		"money": 4886.0,
+		"player_name": "Robin",
+		"stats": {
+			"days_played": 22.0,
+			"harvested": 88.0,
+			"shipped_total": 3936.0
+		},
+		"tool_levels": {
+			"hoe": 2.0,
+			"watering_can": 1.0
+		}
+	},
+	"inventory": {
+		"selected": 0.0,
+		"slots": [
+			{
+				"id": "hoe",
+				"qty": 1.0
+			},
+			{
+				"id": "watering_can",
+				"qty": 1.0
+			},
+			{
+				"id": "hand",
+				"qty": 1.0
+			},
+			{
+				"id": "radish_seeds",
+				"qty": 6.0
+			},
+			{
+				"id": "sunflower",
+				"qty": 3.0
+			},
+			{
+				"id": "bellflower",
+				"qty": 2.0
+			},
+			{
+				"id": "wheat",
+				"qty": 6.0
+			},
+			{
+				"id": "pumpkin",
+				"qty": 1.0
+			},
+			{
+				"id": "wheat_seeds",
+				"qty": 8.0
+			},
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null
+		]
+	},
+	"progress": {
+		"crop_harvests": {
+			"carrot": 32.0,
+			"radish": 44.0,
+			"wheat": 12.0
+		},
+		"items_shipped": 88.0,
+		"level": 7.0,
+		"ribbons": {
+			"apprentice": true,
+			"first_sale": true,
+			"first_sprout": true,
+			"green_thumb": true,
+			"homemaker": true,
+			"sweetheart": true
+		},
+		"shipped": {
+			"carrot": {
+				"gold": 1952.0,
+				"qty": 32.0
+			},
+			"radish": {
+				"gold": 1672.0,
+				"qty": 44.0
+			},
+			"wheat": {
+				"gold": 312.0,
+				"qty": 12.0
+			}
+		},
+		"total_earned": 3936.0,
+		"xp": 1175.0
+	},
+	"relationships": {
+		"events_seen": {
+			"wren_2": true,
+			"wren_4": true,
+			"wren_6": true,
+			"wren_8": true
+		},
+		"gifted": {},
+		"met": {
+			"bram": true,
+			"fenwick": true,
+			"garrick": true,
+			"hattie": true,
+			"maribel": true,
+			"odette": true,
+			"tobin": true,
+			"wren": true
+		},
+		"points": {
+			"bram": 250.0,
+			"fenwick": 250.0,
+			"garrick": 250.0,
+			"hattie": 250.0,
+			"maribel": 250.0,
+			"odette": 250.0,
+			"tobin": 250.0,
+			"wren": 950.0
+		},
+		"talked": {}
+	},
+	"story": {
+		"ending_seen": false,
+		"inbox": [
+			{
+				"id": "hattie_animals",
+				"read": false
+			},
+			{
+				"id": "tobin_hello",
+				"read": false
+			},
+			{
+				"id": "wren_partner",
+				"read": false
+			},
+			{
+				"id": "wren_daisy",
+				"read": false
+			},
+			{
+				"id": "garrick_tools",
+				"read": false
+			},
+			{
+				"id": "odette_bun",
+				"read": false
+			},
+			{
+				"id": "hattie_fair_invite",
+				"read": false
+			},
+			{
+				"id": "hattie_first_harvest",
+				"read": false
+			},
+			{
+				"id": "welcome",
+				"read": false
+			}
+		],
+		"letters_read": {
+			"letter_1": true,
+			"letter_2": true,
+			"letter_3": true,
+			"letter_4": true
+		},
+		"mail_sent": {
+			"garrick_tools": true,
+			"hattie_animals": true,
+			"hattie_fair_invite": true,
+			"hattie_first_harvest": true,
+			"odette_bun": true,
+			"tobin_hello": true,
+			"welcome": true,
+			"wren_daisy": true,
+			"wren_partner": true
+		},
+		"requests_done": {},
+		"stage": 3.0
+	},
+	"version": 1.0,
+	"weather": {
+		"today": "sunny",
+		"tomorrow": "cloudy"
+	}
+}

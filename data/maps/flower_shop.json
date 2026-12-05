@@ -1,0 +1,334 @@
+{
+ "id": "flower_shop",
+ "name": "Petal & Stem",
+ "width": 20,
+ "height": 13,
+ "tile": 16,
+ "outdoor": false,
+ "ground": "res://assets/generated/maps/flower_shop_ground.png",
+ "overlay": "",
+ "solid": [
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111010111111111111",
+  "11110000000000011111",
+  "11110111000000011111",
+  "11110000000001011111",
+  "11111000000001011111",
+  "11111000000000011111",
+  "11110000000000111111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111"
+ ],
+ "props": [
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 129,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_sunflower.png",
+   "x": 130,
+   "y": 40,
+   "w": 12,
+   "h": 15,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 145,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_daisies.png",
+   "x": 148,
+   "y": 39,
+   "w": 8,
+   "h": 16,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 161,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_sunflower_blue.png",
+   "x": 162,
+   "y": 38,
+   "w": 12,
+   "h": 17,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 177,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/vase_blue.png",
+   "x": 179,
+   "y": 44,
+   "w": 10,
+   "h": 11,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 193,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_daisies.png",
+   "x": 196,
+   "y": 39,
+   "w": 8,
+   "h": 16,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 209,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/vase_orange.png",
+   "x": 211,
+   "y": 43,
+   "w": 10,
+   "h": 12,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 225,
+   "y": 50,
+   "w": 14,
+   "h": 13,
+   "sort_y": 63,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_sunflower.png",
+   "x": 226,
+   "y": 40,
+   "w": 12,
+   "h": 15,
+   "sort_y": 55,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 80,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_b.png",
+   "x": 96,
+   "y": 73,
+   "w": 16,
+   "h": 25,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 112,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/daisies.png",
+   "x": 100,
+   "y": 71,
+   "w": 8,
+   "h": 12,
+   "sort_y": 83,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/table_tall.png",
+   "x": 210,
+   "y": 102,
+   "w": 12,
+   "h": 26,
+   "sort_y": 128,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_sunflower_blue.png",
+   "x": 210,
+   "y": 87,
+   "w": 12,
+   "h": 17,
+   "sort_y": 104,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/herb.png",
+   "x": 212,
+   "y": 112,
+   "w": 7,
+   "h": 8,
+   "sort_y": 120,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/vase_tall.png",
+   "x": 67,
+   "y": 133,
+   "w": 10,
+   "h": 11,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_daisies.png",
+   "x": 68,
+   "y": 112,
+   "w": 8,
+   "h": 16,
+   "sort_y": 128,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_sunflower.png",
+   "x": 226,
+   "y": 145,
+   "w": 12,
+   "h": 15,
+   "sort_y": 160,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/rug_medium.png",
+   "x": 130,
+   "y": 116,
+   "w": 28,
+   "h": 28,
+   "sort_y": 144,
+   "layer": "floor"
+  },
+  {
+   "tex": "res://assets/generated/props/bucket_blue.png",
+   "x": 68,
+   "y": 53,
+   "w": 8,
+   "h": 11,
+   "sort_y": 64,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bookshelf_b.png",
+   "x": 96,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  }
+ ],
+ "warps": [],
+ "doors": [
+  {
+   "x": 9,
+   "y": 10,
+   "to": "town",
+   "spawn": "flower_shop"
+  }
+ ],
+ "interact": [
+  {
+   "x": 5,
+   "y": 5,
+   "type": "shop",
+   "shop": "flower_shop"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "type": "shop",
+   "shop": "flower_shop"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "type": "shop",
+   "shop": "flower_shop"
+  }
+ ],
+ "spawns": {
+  "default": [
+   9,
+   9,
+   "n"
+  ],
+  "door": [
+   9,
+   9,
+   "n"
+  ]
+ },
+ "spots": {
+  "flower_keeper": [
+   6,
+   4
+  ],
+  "flower_work": [
+   12,
+   6
+  ],
+  "flower_floor": [
+   9,
+   7
+  ],
+  "event_flower_player": [
+   11,
+   7
+  ],
+  "event_flower_npc": [
+   12,
+   6
+  ]
+ },
+ "music": "shop"
+}

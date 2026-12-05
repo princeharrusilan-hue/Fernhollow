@@ -1,0 +1,96 @@
+{
+  "_about": "The main story. 'beats' run in order; story stage = index of the current beat. Each beat lists journal goals, which hidden letter becomes findable, and what advances to the next beat. advance types: harvest_count (n crops picked), shipped_total (gold earned in the bin), festival (fair cutscene played), letter (letter read). 'letters' are Grandpa's hidden letters; 'scenes' are cutscenes.",
+
+  "grandpa": "Grandpa Ambrose",
+
+  "beats": [
+    {
+      "id": "arrival", "title": "A Letter on the Table",
+      "goals": ["Read the letter Grandpa left on the farmhouse table.", "Till, plant and water. Grow your first crop and pick it."],
+      "letter": "letter_1",
+      "advance": {"type": "harvest_count", "value": 1},
+      "on_enter_mail": "welcome"
+    },
+    {
+      "id": "first_harvest", "title": "First Harvest",
+      "goals": ["Search the hollow stump by the farm pond.", "Earn 2,000g by shipping crops. ({shipped} / 2,000g)"],
+      "letter": "letter_2",
+      "advance": {"type": "shipped_total", "value": 2000},
+      "on_enter_mail": "hattie_first_harvest"
+    },
+    {
+      "id": "money_goal", "title": "Making a Living",
+      "goals": ["Look inside the well in the town plaza.", "Go to the Lantern Fair in the plaza on Autumn 7, from 10 AM."],
+      "letter": "letter_3",
+      "advance": {"type": "festival"},
+      "on_enter_mail": "hattie_fair_invite"
+    },
+    {
+      "id": "festival", "title": "The Lantern Fair",
+      "goals": ["Sit at Grandpa's fishing stump by the river in town."],
+      "letter": "letter_5",
+      "advance": {"type": "letter", "value": "letter_5"},
+      "on_enter_mail": ""
+    },
+    {
+      "id": "ending", "title": "{farm}",
+      "goals": ["The farm is yours now. Keep growing."],
+      "letter": "",
+      "advance": {"type": "none"},
+      "on_enter_mail": "ending_thanks"
+    }
+  ],
+
+  "letters": {
+    "letter_1": {"title": "Grandpa's first letter", "found_text": "Under a seed catalogue on the table, there's an envelope with your name on it.", "body": "Dear {player},\n\nIf you're reading this, {farm} is yours, and I'm sorry I couldn't hand you the keys myself.\n\nI've hidden a few letters around the farm and the town. Call it an old man's game. Each one will turn up when you're ready for it.\n\nFirst things first: there are radish seeds in your pack. Till the soil with the hoe, plant them, and water them every day. They only grow on days they're watered. Patience is most of farming. The rest is getting up early.\n\nWith love,\nGrandpa Ambrose"},
+    "letter_2": {"title": "Grandpa's second letter", "found_text": "Tucked deep inside the hollow stump is a waxed envelope.", "body": "Dear {player},\n\nYou found my thinking stump! I sat here most evenings, watching the pond and planning seasons that didn't always go to plan.\n\nYour first harvest. I wish I'd seen your face. The first one always tastes the best, even if it's only a radish.\n\nNow: put your crops in the shipping bin by the house. Whatever's in there is sold overnight. Earn enough to keep the place going, and you'll find my next letter somewhere the whole town gathers.\n\nProud of you already,\nGrandpa"},
+    "letter_3": {"title": "Grandpa's third letter", "found_text": "Tied to the well chain, just above the water, is a little tin. Inside: a letter.", "body": "Dear {player},\n\nIf you've earned enough to find this, the farm is truly standing on its own feet again. So are you.\n\nThis well is the middle of Fernhollow. Everyone passes it. Hattie, Tobin, Fenwick, the shopkeepers... they were my family, after your grandmother passed. I hope they'll be yours.\n\nEvery autumn the town holds the Lantern Fair right here in the plaza. Go. Hattie has something for you. I asked her to wait until the fair, because some things should be read with lanterns lit.\n\nYour Grandpa"},
+    "letter_4": {"title": "Grandpa's fourth letter", "found_text": "Hattie hands you an envelope, soft from years of waiting.", "body": "Dear {player},\n\nHappy Lantern Fair.\n\nEach lantern is for someone we've lost, and someone we've found. This year, light one for me, and look around at who's standing next to you.\n\nI was never good at saying things out loud, so I wrote them down. I always hoped you'd come to Fernhollow one day. I think you were always meant to.\n\nThere's one letter left. You'll find it where I spent my evenings, by the river, where the fish never bit and I never minded.\n\nLove always,\nGrandpa"},
+    "letter_5": {"title": "Grandpa's last letter", "found_text": "Under a flat stone beside the fishing stump is the last letter.", "body": "Dear {player},\n\nThis is the last one. I'm glad you sat here. Look at the river for a moment before you read on.\n\nI didn't leave you a farm so you'd have work. I left it so you'd have a home. A place where things grow because someone shows up every day and cares for them. That's all a home is.\n\n{farm} is yours. The town is yours. Plant what you like.\n\nI'll be in the larkspur, every spring.\n\nAll my love, always,\nGrandpa Ambrose"}
+  },
+
+  "scenes": {
+    "intro": [
+      {"narrate": "Spring, Day 1. You've arrived at {farm}, the farm your late grandfather left to you."},
+      {"narrate": "The house is dusty, the field is bare, and somewhere a chicken is complaining."},
+      {"narrate": "Grandpa always said he'd hidden something for you here. Maybe it's time to look."}
+    ],
+    "festival": {
+      "map": "town", "player_spot": "fair_letter_player", "player_face": "e",
+      "actors": {"hattie": ["fair_letter_hattie", "w"]},
+      "steps": [
+        {"narrate": "A rope ring clacks against a peg. Across the square, Hattie waves you over with a folded envelope."},
+        {"say": "hattie", "text": "#happy {player}! You came. Ambrose would be beside himself."},
+        {"say": "hattie", "text": "He gave me this years ago and made me promise: 'At the Lantern Fair, Hattie. Not a day before.'"},
+        {"say": "hattie", "text": "#sad I'll admit I nearly peeked. Twice. Here, it's yours."},
+        {"letter": "letter_4"},
+        {"say": "hattie", "text": "#happy Now come and light a lantern. Everyone's waiting."},
+        {"choice": "Hattie steadies the paper while you light the wick. Who is this one for?", "options": [
+          {"text": "For Grandpa.", "then": [{"say": "hattie", "text": "#happy For Ambrose, then. He always let go a little too soon."}]},
+          {"text": "For our farm.", "then": [{"say": "hattie", "text": "#happy For {farm}. He'd have liked that."}]}
+        ]},
+        {"fair_release": true},
+        {"say": "hattie", "text": "#happy Look, yours caught the wind first. There it goes, downriver!"}
+      ]
+    },
+    "ending": {
+      "map": "farm", "player_spot": "end_player", "player_face": "s", "time": 1900,
+      "actors": {"hattie": ["end_1", "n"], "tobin": ["end_2", "n"], "fenwick": ["end_3", "n"], "wren": ["end_4", "n"], "bram": ["end_5", "n"], "odette": ["end_6", "n"], "garrick": ["end_7", "n"], "maribel": ["end_8", "n"]},
+      "steps": [
+        {"narrate": "That evening, there's a knock at the door. Half of Fernhollow is standing in your yard."},
+        {"say": "hattie", "text": "#happy We heard you found Ambrose's last letter. We thought you shouldn't be alone tonight."},
+        {"say": "tobin", "text": "#happy I brought a bench! For the yard. Every farm needs a sitting bench."},
+        {"say": "odette", "text": "#happy And I brought pie. Every farm needs pie more than a bench."},
+        {"say": "fenwick", "text": "He'd be glad. That's all. Glad."},
+        {"say": "garrick", "text": "Your tools are good. Your farm's good. ...That's a compliment."},
+        {"say": "bram", "text": "#happy To {farm}! And to the best customer in the valley!"},
+        {"say": "maribel", "text": "#happy I brought larkspur. It seemed right."},
+        {"partner_scene": "wren"},
+        {"say": "wren", "text": "#happy Welcome home, {player}.", "if_not_partner": true},
+        {"narrate": "The lanterns from the fair still hang along the fence. The field is green. The house is warm."},
+        {"narrate": "{farm} is home."},
+        {"the_end": true}
+      ]
+    }
+  }
+}

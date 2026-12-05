@@ -1,0 +1,7 @@
+{
+  "_about": "Festivals shown on the plaza calendar. On a festival day every NPC uses its 'festival' schedule, shops stay closed and the map's festival decorations appear. Birthdays are read from data/npcs.json.",
+  "festivals": [
+    {"id": "lantern_fair", "name": "Lantern Fair", "season": 1, "day": 7, "start": 1000, "end": 2200, "map": "town",
+     "desc": "Stalls open 10 AM to 10 PM. Gather at the plaza hearth after 7 PM for the lantern flight."}
+  ]
+}

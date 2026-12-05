@@ -1,0 +1,220 @@
+{
+ "id": "blacksmith",
+ "name": "Ember & Anvil",
+ "width": 20,
+ "height": 13,
+ "tile": 16,
+ "outdoor": false,
+ "ground": "res://assets/generated/maps/blacksmith_ground.png",
+ "overlay": "",
+ "solid": [
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111100001101111111",
+  "11110000000111111111",
+  "11110111000000011111",
+  "11110000000000011111",
+  "11110000000000011111",
+  "11111000000001111111",
+  "11110000000001111111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111"
+ ],
+ "props": [
+  {
+   "tex": "res://assets/generated/props/forge.png",
+   "x": 213,
+   "y": 42,
+   "w": 21,
+   "h": 32,
+   "sort_y": 74,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_fire_02_strip4.png",
+   "x": 209,
+   "y": 59,
+   "w": 8,
+   "h": 12,
+   "sort_y": 71,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 10.0
+  },
+  {
+   "tex": "res://assets/generated/props/anvil.png",
+   "x": 179,
+   "y": 63,
+   "w": 26,
+   "h": 17,
+   "sort_y": 80,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_swords.png",
+   "x": 65,
+   "y": 42,
+   "w": 13,
+   "h": 20,
+   "sort_y": 62,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_water.png",
+   "x": 81,
+   "y": 46,
+   "w": 13,
+   "h": 16,
+   "sort_y": 62,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/trough.png",
+   "x": 161,
+   "y": 44,
+   "w": 29,
+   "h": 17,
+   "sort_y": 61,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 80,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_b.png",
+   "x": 96,
+   "y": 73,
+   "w": 16,
+   "h": 25,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 112,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/sword_ground.png",
+   "x": 99,
+   "y": 72,
+   "w": 10,
+   "h": 11,
+   "sort_y": 83,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crate_tall.png",
+   "x": 64,
+   "y": 108,
+   "w": 16,
+   "h": 36,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crates_wide.png",
+   "x": 208,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "sort_y": 160,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/ore_gold.png",
+   "x": 147,
+   "y": 50,
+   "w": 10,
+   "h": 10,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/ore_coal.png",
+   "x": 131,
+   "y": 51,
+   "w": 10,
+   "h": 10,
+   "sort_y": 61,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/ore_silver.png",
+   "x": 115,
+   "y": 49,
+   "w": 10,
+   "h": 10,
+   "sort_y": 59,
+   "layer": "sort"
+  }
+ ],
+ "warps": [],
+ "doors": [
+  {
+   "x": 9,
+   "y": 10,
+   "to": "town",
+   "spawn": "blacksmith"
+  }
+ ],
+ "interact": [
+  {
+   "x": 5,
+   "y": 5,
+   "type": "shop",
+   "shop": "blacksmith"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "type": "shop",
+   "shop": "blacksmith"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "type": "shop",
+   "shop": "blacksmith"
+  }
+ ],
+ "spawns": {
+  "default": [
+   9,
+   9,
+   "n"
+  ],
+  "door": [
+   9,
+   9,
+   "n"
+  ]
+ },
+ "spots": {
+  "smith_keeper": [
+   6,
+   4
+  ],
+  "smith_anvil": [
+   11,
+   5
+  ],
+  "smith_floor": [
+   9,
+   7
+  ]
+ },
+ "music": "shop"
+}

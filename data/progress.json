@@ -1,0 +1,29 @@
+{
+  "_about": "Farming skill (XP + levels), per-crop mastery, ribbons (achievements) and the shipping collection log. Read by scripts/autoload/progress.gd.",
+  "xp_per_harvest": 8,
+  "xp_per_gold": 0.12,
+  "levels": [0, 50, 130, 240, 400, 620, 900, 1250, 1700, 2250],
+  "level_rewards": {
+    "3": {"money": 150, "note": "Level 3! Your know-how pays off: +150g."},
+    "5": {"money": 300, "energy": 10, "note": "Level 5! You feel fitter. Max energy +10 and +300g."},
+    "8": {"money": 500, "note": "Level 8! Master farmer in the making: +500g."},
+    "10": {"money": 1000, "energy": 10, "note": "Level 10! Top of the field. Max energy +10 and +1000g."}
+  },
+  "mastery_tiers": [15, 40, 80],
+  "mastery_names": ["Bronze", "Silver", "Gold"],
+  "mastery_bonus": [0.1, 0.2, 0.35],
+  "ribbons": [
+    {"id": "first_sprout", "name": "First Sprout", "desc": "Harvest your first crop.", "cond": "harvested", "n": 1},
+    {"id": "green_thumb", "name": "Green Thumb", "desc": "Harvest 50 crops.", "cond": "harvested", "n": 50},
+    {"id": "bumper_crop", "name": "Bumper Crop", "desc": "Harvest 200 crops.", "cond": "harvested", "n": 200},
+    {"id": "first_sale", "name": "Open for Business", "desc": "Ship your first item.", "cond": "items_shipped", "n": 1},
+    {"id": "stall_stocker", "name": "Stall Stocker", "desc": "Ship 100 items.", "cond": "items_shipped", "n": 100},
+    {"id": "collector", "name": "Collector", "desc": "Ship 10 different kinds of goods.", "cond": "distinct_shipped", "n": 10},
+    {"id": "nest_egg", "name": "Nest Egg", "desc": "Earn 10,000g from shipping.", "cond": "total_earned", "n": 10000},
+    {"id": "apprentice", "name": "Apprentice Farmer", "desc": "Reach farming level 5.", "cond": "level", "n": 5},
+    {"id": "master_farmer", "name": "Master Farmer", "desc": "Reach farming level 10.", "cond": "level", "n": 10},
+    {"id": "crop_master", "name": "Crop Master", "desc": "Reach Gold mastery on any crop.", "cond": "any_gold", "n": 1},
+    {"id": "sweetheart", "name": "Sweetheart", "desc": "Reach 8 hearts with someone.", "cond": "max_hearts", "n": 8},
+    {"id": "homemaker", "name": "Homemaker", "desc": "Settle down with a partner.", "cond": "has_partner", "n": 1}
+  ]
+}

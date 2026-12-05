@@ -1,0 +1,207 @@
+{
+  "_about": "Everyday dialogue. Each NPC has 'intro' (first meeting) and 'lines': a list of {conditions..., text: [one line is picked per day]}. Conditions: min_story, max_story, min_hearts, max_hearts, season, map, flag, not_flag, partner (true/false). When several entries match, the one with the most conditions wins. Start a line with #happy, #sad, #unique, #love or #angry to change the portrait. {player} and {farm} are replaced. Use | to split one line into several boxes. Gift reactions live under 'gift' here, or in data/romance.json for romance NPCs.",
+
+  "wren": {
+    "lantern_fair": "#happy Hold yours up to the light. See those little veins? I pressed a leaf into the paper before it dried.",
+    "intro": ["#sad Oh! Sorry, I didn't see you there.|You're the one who took over {farm}? I'm Wren. I work at Petal & Stem, with Maribel.|...That's all. Nice to meet you."],
+    "lines": [
+      {"max_hearts": 2, "text": [
+        "#sad Um. Hello.",
+        "Maribel says I talk to the plants more than to people. She's... not wrong.",
+        "I moved here last spring. Everyone's kind. I'm just slow at the talking part.",
+        "#unique The soil here is good. Your grandfather used to say that, apparently.",
+        "Hello, {player}. Are you... buying flowers? Or just saying hello? Either is fine."]},
+      {"min_hearts": 3, "text": [
+        "#happy Oh, {player}! I was hoping you'd come by. Not that I was waiting. I wasn't.",
+        "I found a bellflower growing through a crack by the well. Stubborn little thing. I liked it.",
+        "Do you ever talk to your crops? You can tell me. I won't laugh.",
+        "#happy Maribel let me make the window display this week. Did you see it?",
+        "My mother kept a garden in the city, on a balcony the size of a doormat. I think that's where I got it from."]},
+      {"min_hearts": 6, "text": [
+        "#happy There you are. My day feels a bit tidier when you stop by.",
+        "I pressed one of your sunflowers in a book. I hope that's not strange.",
+        "#love I used to think this town was too quiet. Now the quiet just feels... safe.",
+        "When I can't sleep I walk down to the river and count the ducks. You should come, sometime.",
+        "#happy You have soil on your nose. No, the other side. ...There."]},
+      {"partner": true, "text": [
+        "#love Good morning, love. I put fresh daisies on your windowsill on my way to work.",
+        "#happy Maribel keeps teasing me. I keep smiling anyway.",
+        "#love Come by the river tonight? I'll bring tea. You bring yourself.",
+        "#happy I told the seedlings about you. They approve."]},
+      {"season": 1, "max_hearts": 5, "text": ["#unique Autumn flowers are sturdier than spring ones. They have to be.", "The sunflowers are coming in. Everything feels golden."]},
+      {"min_story": 4, "min_hearts": 3, "text": ["#happy I'm glad you stayed, {player}. The farm looks alive again."]}
+    ],
+    "birthday": "#love You remembered my birthday? I... thank you. Truly."
+  },
+
+  "hattie": {
+    "lantern_fair": "#happy Ambrose used to check where the wind was going first. Said that was how his lantern would find its way home.",
+    "intro": ["#happy Well, look at you! You have Ambrose's eyes, you know.|I'm Hattie Marlowe. I taught half this town to read, and your grandfather to play cards. He never did learn to lose.|If you need anything at all, I'm usually by the notice board in the plaza."],
+    "lines": [
+      {"max_story": 0, "text": [
+        "Have you looked around the farmhouse yet? Ambrose was a terrible housekeeper but a wonderful hider of things.",
+        "The General Store sells seeds. Bram will talk your ear off, but he means well.",
+        "#happy Radishes grow quickly. Start with those and you'll have something to show by the end of the week."]},
+      {"min_story": 1, "max_story": 1, "text": [
+        "#happy Your first harvest! Ambrose would have made a terrible fuss. He'd have rung the bell by the well.",
+        "Keep shipping what you grow. A farm earns its keep a basket at a time.",
+        "Ambrose loved that little pond at {farm}. He used to sit on the old stump there and think."]},
+      {"min_story": 2, "max_story": 2, "text": [
+        "The Lantern Fair is on the 7th of Autumn, in the plaza. Everyone comes. You'll come too, won't you?",
+        "#unique I have something of Ambrose's that I'm meant to give you. At the fair, he said. He was always dramatic.",
+        "Have you peeked into the plaza well? Ambrose dropped more than coins down there, I'd wager."]},
+      {"min_story": 3, "max_story": 3, "text": [
+        "#sad Did you read it? He wrote that letter years ago, you know. He always hoped you'd come.",
+        "He used to fish at the stump by the river every evening. Go and sit there sometime."]},
+      {"min_story": 4, "text": [
+        "#happy The town feels younger with you in it, {player}.",
+        "I've started a new card game on Saturdays. Fair warning: I don't lose either.",
+        "Ambrose would be proud. I'm only saying what's true."]},
+      {"min_hearts": 5, "text": ["#happy You always make time for an old woman. That's rarer than you think.", "Come by the bakery on Saturday mornings. I'll buy you a honey bun and tell you embarrassing stories about Ambrose."]}
+    ],
+    "gift": {
+      "loved": ["#happy Oh! For me? You wonderful thing. This is exactly what I would have chosen myself."],
+      "liked": ["#happy How thoughtful. Thank you, dear."],
+      "neutral": ["Thank you, {player}. That's kind."],
+      "disliked": ["#sad Oh. Well. It's the thought that counts, isn't it?"]
+    },
+    "birthday": "#happy You remembered my birthday! I'm touched. Truly."
+  },
+
+  "tobin": {
+    "lantern_fair": "#unique The rings are offcuts from my workshop. I threw sixteen before I got one on that middle peg.",
+    "intro": ["#happy Hey! You're the new farmer! I'm Tobin. I build things. Fences, sheds, the occasional emotional support birdhouse.|If your grandfather's barn starts leaning, come find me. I'll straighten it out."],
+    "lines": [
+      {"text": [
+        "Morning! Smell that? Fresh-cut pine. Best smell in the world. Second best is Odette's bread.",
+        "#unique I'm building a bench for the riverside. Fenwick says it's for him. It's for everyone. Mostly him.",
+        "If you ever need a hand at {farm}, just shout. Loudly. I wear earplugs when I'm sawing.",
+        "Garrick sharpened my chisels for free yesterday. Don't tell anyone, he'll lose his grumpy reputation.",
+        "#happy Your grandfather taught me to whittle. I was terrible. I'm less terrible now."]},
+      {"min_story": 2, "text": ["#happy The Lantern Fair's coming up! I'm making the stalls this year. Well, fixing last year's.", "Busy times. Good times. Hey, how's the farm treating you?"]},
+      {"season": 1, "text": ["Autumn means pumpkin pie season. I have plans. Big pie plans."]},
+      {"min_hearts": 5, "text": ["#happy You're good people, {player}. I can tell. I'm usually right about wood and people.", "Want to hear about the time I built a boat? It sank. Lovely boat though."]}
+    ],
+    "gift": {
+      "loved": ["#happy Whoa! Seriously? You're the best, {player}!"],
+      "liked": ["#happy Nice, thanks! This'll keep me going."],
+      "neutral": ["Oh, cool. Thanks!"],
+      "disliked": ["#sad Ah... flowers make me sneeze. But thanks for thinking of me!"]
+    },
+    "birthday": "#happy A birthday present?! Okay, now I'm going to cry a little. Sawdust in my eye. Definitely sawdust."
+  },
+
+  "fenwick": {
+    "lantern_fair": "See that lantern turning sideways? Wind off the river. It'll straighten out past the willows.",
+    "intro": ["Hm. Ambrose's grandchild. You've got his stubborn chin.|Name's Fenwick. I fish. That's about the whole of it."],
+    "lines": [
+      {"text": [
+        "Fish aren't biting. They never bite when someone's talking.",
+        "Your grandfather sat on that stump down the river every evening for thirty years. Never caught much. Didn't mind.",
+        "#unique Weather's turning. I can feel it in my knee.",
+        "Crops are like fish. You can't hurry them. You can only show up.",
+        "Hm."]},
+      {"min_hearts": 4, "text": ["#happy You're all right, kid. Ambrose would've liked how you work.", "Here's a tip for {farm}: water early, before the sun's high. That's what he did."]},
+      {"min_story": 3, "text": ["#sad Hattie gave you his letter, did she? Good. He fretted over that thing for a whole winter.", "Go sit on his stump. Read whatever he left there. Then come tell me if the fish are biting."]},
+      {"min_story": 4, "text": ["#happy Feels like he's still around, some evenings. Watching his farm grow."]}
+    ],
+    "gift": {
+      "loved": ["#happy ...Well. That's mighty kind of you. Mighty kind."],
+      "liked": ["Hm. Thanks. I'll eat that tonight."],
+      "neutral": ["Hm. Thanks."],
+      "disliked": ["#angry What am I meant to do with this? Never mind. Thanks, I suppose."]
+    },
+    "birthday": "#happy Nobody's remembered my birthday since Ambrose. Thank you, kid."
+  },
+
+  "bram": {
+    "lantern_fair": "#happy I supplied twelve sheets of paper. Wren has turned them into thirteen lanterns. I may have to recount.",
+    "intro": ["#happy A new face! Welcome, welcome! I'm Bram, and this is Fernhollow General. Seeds, sundries, and the finest small talk in the valley!"],
+    "lines": [
+      {"text": [
+        "#happy Seeds change with the season! Spring stock goes out when Autumn comes in.",
+        "Did you know cauliflowers take a whole week? Worth it, though. Worth it.",
+        "If you grow it, I'll buy it! Well, the shipping bin will. Same thing, really.",
+        "I'm closed on Wednesdays. A man needs a day to reorganise his shelves for fun."]},
+      {"min_story": 2, "text": ["#happy Business is booming, thanks to {farm}! I've ordered fancier seeds. Have a look!"]},
+      {"min_hearts": 5, "text": ["#happy You're my favourite customer. Don't tell the others. There are only six of them."]}
+    ],
+    "gift": {
+      "loved": ["#happy For me?! This is top-shelf stuff, {player}!"],
+      "liked": ["#happy Ooh, thank you!"],
+      "neutral": ["Oh! Thank you kindly."],
+      "disliked": ["#sad Ah. Hm. I'll... find a use for it."]
+    },
+    "birthday": "#happy A birthday gift! Business AND friendship. Today is a good day."
+  },
+
+  "odette": {
+    "lantern_fair": "#happy Follow the smell of toasted honey. I kept a tray under the red awning for anyone who wants a bun.",
+    "intro": ["#happy There's flour on everything, don't mind it. I'm Odette. If you're hungry, you're in the right place."],
+    "lines": [
+      {"text": [
+        "#happy Eat something before you work the fields, dear. An empty farmer makes a sad harvest.",
+        "Honey buns are best warm. Pie is best always.",
+        "Your grandfather bought a crusty loaf every Thursday. Every single one, for thirty years.",
+        "I'm closed Mondays. The ovens need a rest, and so do I."]},
+      {"season": 1, "text": ["#happy Autumn wheat makes the best bread. If you grow any at {farm}, I'll be thrilled."]},
+      {"min_hearts": 5, "text": ["#happy You're too thin. Here, take a crust. No arguing.", "Hattie tells me you're doing wonderfully. She's a terrible gossip, but an accurate one."]}
+    ],
+    "gift": {
+      "loved": ["#happy Oh, this is lovely! I know exactly what I'll bake with it."],
+      "liked": ["#happy Thank you, dear!"],
+      "neutral": ["How kind, thank you."],
+      "disliked": ["#sad Kale? Oh dear. I'll... put it somewhere."]
+    },
+    "birthday": "#happy You remembered! Come here, you're getting a hug and a bun."
+  },
+
+  "garrick": {
+    "lantern_fair": "The hearth draws well this year. Hold your lantern above the rim and let the warm air do the work.",
+    "intro": ["Hm. New farmer. I'm Garrick. I make tools. Better tools mean less sweat.|That's all you need to know about me."],
+    "lines": [
+      {"text": [
+        "Bring coin, I'll make your hoe better. Copper first. Steel after that.",
+        "A good tool remembers the hand that uses it.",
+        "#angry Don't touch the forge. It's hot. Everyone touches the forge.",
+        "Closed Sundays. Even fire needs a day off."]},
+      {"min_hearts": 4, "text": ["#happy You take care of your tools. I notice that. Most don't.", "Tobin told you I sharpened his chisels for free? ...He talks too much."]},
+      {"min_story": 3, "text": ["Steel upgrades are ready, if you can afford them. {farm} has grown enough to need them."]}
+    ],
+    "gift": {
+      "loved": ["#happy ...Huh. That's good. Thanks."],
+      "liked": ["Not bad. Thanks."],
+      "neutral": ["Hm."],
+      "disliked": ["#angry I don't want this."]
+    },
+    "birthday": "#happy My birthday? ...Who told you. ...Thanks."
+  },
+
+  "maribel": {
+    "lantern_fair": "#happy Wren put my rose petals in the pink paper. You can see them when the lantern catches the light.",
+    "intro": ["#happy Welcome to Petal & Stem! I'm Maribel. Flowers, pots, and a shoulder to cry on if you need one.|My apprentice Wren is around somewhere. She's shy, but she has the best eye in the valley."],
+    "lines": [
+      {"text": [
+        "#happy Every flower means something. Bellflowers mean gratitude. Poppies mean 'I'm thinking of you'.",
+        "Wren's been humming lately. She never used to hum.",
+        "Closed Tuesdays! That's when I go flower hunting in the hills.",
+        "Your grandfather bought one larkspur every spring. Never said who it was for."]},
+      {"min_hearts": 4, "text": ["#happy You've got a gentle way with growing things. It shows at {farm}."]},
+      {"flag": "partner_wren", "text": ["#happy So, you and Wren! I knew it before either of you did. Florist's intuition."]}
+    ],
+    "gift": {
+      "loved": ["#happy Oh, how gorgeous! You have taste, {player}."],
+      "liked": ["#happy How sweet of you!"],
+      "neutral": ["Thank you, dear."],
+      "disliked": ["#sad Oh. A radish. How... earthy."]
+    },
+    "birthday": "#happy A birthday gift! You've made my whole week."
+  },
+
+  "_generic": {
+    "already_talked": ["We already chatted today. See you tomorrow!"],
+    "already_gifted": ["You've already given me something today. Thank you, though!"],
+    "cant_gift": ["I can't accept that, but thank you."],
+    "busy": ["Not right now, sorry."]
+  }
+}

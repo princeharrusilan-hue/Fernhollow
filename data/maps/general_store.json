@@ -1,0 +1,269 @@
+{
+ "id": "general_store",
+ "name": "Fernhollow General",
+ "width": 20,
+ "height": 13,
+ "tile": 16,
+ "outdoor": false,
+ "ground": "res://assets/generated/maps/general_store_ground.png",
+ "overlay": "",
+ "solid": [
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11110101011010101111",
+  "11111000000001001111",
+  "11110011110000001111",
+  "11110000000000001111",
+  "11111000000000111111",
+  "11111000000000111111",
+  "11110000000000001111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111"
+ ],
+ "props": [
+  {
+   "tex": "res://assets/generated/props/bookshelf.png",
+   "x": 80,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/shelf_open.png",
+   "x": 112,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/drawers.png",
+   "x": 144,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bookshelf_b.png",
+   "x": 160,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/shelf_open.png",
+   "x": 192,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/cabinet.png",
+   "x": 225,
+   "y": 38,
+   "w": 13,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 96,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_b.png",
+   "x": 112,
+   "y": 73,
+   "w": 16,
+   "h": 25,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 128,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_b.png",
+   "x": 144,
+   "y": 73,
+   "w": 16,
+   "h": 25,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crates_wide.png",
+   "x": 224,
+   "y": 112,
+   "w": 32,
+   "h": 32,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel.png",
+   "x": 65,
+   "y": 128,
+   "w": 13,
+   "h": 16,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_open.png",
+   "x": 65,
+   "y": 112,
+   "w": 13,
+   "h": 16,
+   "sort_y": 128,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crate_pair.png",
+   "x": 64,
+   "y": 50,
+   "w": 16,
+   "h": 28,
+   "sort_y": 78,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/rug_medium.png",
+   "x": 146,
+   "y": 116,
+   "w": 28,
+   "h": 28,
+   "sort_y": 144,
+   "layer": "floor"
+  },
+  {
+   "tex": "res://assets/generated/props/table_cloth.png",
+   "x": 209,
+   "y": 66,
+   "w": 13,
+   "h": 13,
+   "sort_y": 79,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/crops/pumpkin_05.png",
+   "x": 210,
+   "y": 57,
+   "w": 12,
+   "h": 14,
+   "sort_y": 71,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/crops/carrot_05.png",
+   "x": 98,
+   "y": 71,
+   "w": 12,
+   "h": 12,
+   "sort_y": 83,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/crops/cauliflower_05.png",
+   "x": 146,
+   "y": 71,
+   "w": 12,
+   "h": 12,
+   "sort_y": 83,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/coins.png",
+   "x": 128,
+   "y": 70,
+   "w": 16,
+   "h": 11,
+   "sort_y": 81,
+   "layer": "sort"
+  }
+ ],
+ "warps": [],
+ "doors": [
+  {
+   "x": 10,
+   "y": 10,
+   "to": "town",
+   "spawn": "general_store"
+  }
+ ],
+ "interact": [
+  {
+   "x": 6,
+   "y": 5,
+   "type": "shop",
+   "shop": "general_store"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "type": "shop",
+   "shop": "general_store"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "type": "shop",
+   "shop": "general_store"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "type": "shop",
+   "shop": "general_store"
+  }
+ ],
+ "spawns": {
+  "default": [
+   10,
+   9,
+   "n"
+  ],
+  "door": [
+   10,
+   9,
+   "n"
+  ]
+ },
+ "spots": {
+  "store_keeper": [
+   7,
+   4
+  ],
+  "store_browse": [
+   13,
+   6
+  ],
+  "store_floor": [
+   10,
+   7
+  ]
+ },
+ "music": "shop"
+}

@@ -1,0 +1,16 @@
+{
+  "_about": "Small requests from villagers. They appear in the journal when their conditions are met (season, min_story, min_day) and last until the end of that season. Complete one by talking to the villager (E) while carrying the items. reward: money and friendship points (100 = 1 heart).",
+
+  "r_odette_carrots": {"from": "odette", "title": "Carrots for cake", "text": "Odette needs 5 carrots for a carrot cake.", "need": ["carrot", 5], "season": 0, "min_day": 3, "reward_money": 350, "reward_points": 60,
+    "thanks": "#happy Five beautiful carrots! You've saved my cake. Here, take this, and come back for a slice."},
+  "r_fenwick_potatoes": {"from": "fenwick", "title": "Potato supper", "text": "Fenwick wants 3 potatoes for his stew.", "need": ["potato", 3], "season": 0, "min_story": 1, "reward_money": 320, "reward_points": 70,
+    "thanks": "#happy Good potatoes. Ambrose's soil, that is. Here's for your trouble."},
+  "r_hattie_cauliflower": {"from": "hattie", "title": "A cauliflower for Hattie", "text": "Hattie would love a fresh cauliflower.", "need": ["cauliflower", 1], "season": 0, "min_story": 2, "reward_money": 400, "reward_points": 80,
+    "thanks": "#happy Oh, a perfect head! You grow them just like he did."},
+  "r_tobin_wheat": {"from": "tobin", "title": "Thatching wheat", "text": "Tobin needs 6 wheat to thatch the fair stalls.", "need": ["wheat", 6], "season": 1, "reward_money": 260, "reward_points": 60,
+    "thanks": "#happy Perfect! The stalls will look amazing. You're a lifesaver!"},
+  "r_wren_sunflower": {"from": "wren", "title": "One sunflower", "text": "Wren wants a sunflower for the shop window.", "need": ["sunflower", 1], "season": 1, "min_day": 4, "reward_money": 200, "reward_points": 60,
+    "thanks": "#love It's perfect. The whole window will be about this one flower. Thank you, {player}."},
+  "r_garrick_pumpkin": {"from": "garrick", "title": "A pumpkin for Garrick", "text": "Garrick wants a pumpkin. He won't say why.", "need": ["pumpkin", 1], "season": 1, "min_story": 2, "reward_money": 500, "reward_points": 70,
+    "thanks": "#happy ...It's for carving. Don't tell anyone. Thanks."}
+}

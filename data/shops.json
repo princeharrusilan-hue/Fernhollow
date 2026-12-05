@@ -1,0 +1,236 @@
+{
+  "_about": "One entry per shop. open/close are HHMM. closed_weekday: 0 = Monday ... 6 = Sunday. buy_rate = share of an item's sell value the shop pays (0 = this shop does not buy). Stock entries may have conditions: seasons, min_story, max_story, flag, not_flag, min_hearts {npc: hearts}, tool_level {tool: level}. An entry with 'upgrade' raises a tool level instead of giving an item.",
+ "general_store": {
+  "name": "Fernhollow General",
+  "keeper": "bram",
+  "keeper_spot": "store_keeper",
+  "map": "general_store",
+  "open": 900,
+  "close": 1700,
+  "closed_weekday": 2,
+  "buy_rate": 1.0,
+  "buys": [
+   "crop",
+   "food",
+   "gift",
+   "seed",
+   "animal"
+  ],
+  "greeting": "Welcome to Fernhollow General! If it grows, I sell the seed for it.",
+  "stock": [
+   {
+    "item": "radish_seeds",
+    "price": 15,
+    "seasons": [
+     0
+    ]
+   },
+   {
+    "item": "parsnip_seeds",
+    "price": 20,
+    "seasons": [
+     0
+    ]
+   },
+   {
+    "item": "carrot_seeds",
+    "price": 25,
+    "seasons": [
+     0
+    ]
+   },
+   {
+    "item": "potato_seeds",
+    "price": 35,
+    "seasons": [
+     0
+    ],
+    "min_story": 1
+   },
+   {
+    "item": "kale_seeds",
+    "price": 40,
+    "seasons": [
+     0
+    ],
+    "min_story": 2
+   },
+   {
+    "item": "cauliflower_seeds",
+    "price": 60,
+    "seasons": [
+     0
+    ],
+    "min_story": 2
+   },
+   {
+    "item": "wheat_seeds",
+    "price": 10,
+    "seasons": [
+     1
+    ]
+   },
+   {
+    "item": "beetroot_seeds",
+    "price": 25,
+    "seasons": [
+     1
+    ]
+   },
+   {
+    "item": "sunflower_seeds",
+    "price": 45,
+    "seasons": [
+     1
+    ],
+    "min_story": 1
+   },
+   {
+    "item": "cabbage_seeds",
+    "price": 50,
+    "seasons": [
+     1
+    ],
+    "min_story": 2
+   },
+   {
+    "item": "pumpkin_seeds",
+    "price": 70,
+    "seasons": [
+     1
+    ],
+    "min_story": 2
+   }
+  ]
+ },
+ "bakery": {
+  "name": "The Warm Crumb",
+  "keeper": "odette",
+  "keeper_spot": "bakery_keeper",
+  "map": "bakery",
+  "open": 900,
+  "close": 1700,
+  "closed_weekday": 0,
+  "buy_rate": 0.0,
+  "buys": [],
+  "greeting": "Fresh out of the oven! Farm work is hungry work, dear.",
+  "stock": [
+   {
+    "item": "herbal_tea",
+    "price": 25
+   },
+   {
+    "item": "bread",
+    "price": 40
+   },
+   {
+    "item": "honey_bun",
+    "price": 70
+   },
+   {
+    "item": "harvest_pie",
+    "price": 140,
+    "min_story": 2
+   }
+  ]
+ },
+ "blacksmith": {
+  "name": "Ember & Anvil",
+  "keeper": "garrick",
+  "keeper_spot": "smith_keeper",
+  "map": "blacksmith",
+  "open": 900,
+  "close": 1700,
+  "closed_weekday": 6,
+  "buy_rate": 0.0,
+  "buys": [],
+  "greeting": "Tools. Better ones cost you less sweat. Simple as that.",
+  "stock": [
+   {
+    "upgrade": "hoe",
+    "level": 2,
+    "name": "Copper Hoe",
+    "price": 600,
+    "icon": "res://assets/sunnyside/ui/shovel.png",
+    "desc": "Tilling costs 3 energy instead of 4.",
+    "tool_level": {
+     "hoe": 1
+    }
+   },
+   {
+    "upgrade": "hoe",
+    "level": 3,
+    "name": "Steel Hoe",
+    "price": 1600,
+    "icon": "res://assets/sunnyside/ui/shovel.png",
+    "desc": "Tilling costs 2 energy.",
+    "tool_level": {
+     "hoe": 2
+    },
+    "min_story": 3
+   },
+   {
+    "upgrade": "watering_can",
+    "level": 2,
+    "name": "Copper Watering Can",
+    "price": 600,
+    "icon": "res://assets/sunnyside/ui/water.png",
+    "desc": "Watering costs 2 energy instead of 3.",
+    "tool_level": {
+     "watering_can": 1
+    }
+   },
+   {
+    "upgrade": "watering_can",
+    "level": 3,
+    "name": "Steel Watering Can",
+    "price": 1600,
+    "icon": "res://assets/sunnyside/ui/water.png",
+    "desc": "Watering costs 1 energy.",
+    "tool_level": {
+     "watering_can": 2
+    },
+    "min_story": 3
+   }
+  ]
+ },
+ "flower_shop": {
+  "name": "Petal & Stem",
+  "keeper": "maribel",
+  "keeper_spot": "flower_keeper",
+  "map": "flower_shop",
+  "open": 900,
+  "close": 1700,
+  "closed_weekday": 1,
+  "buy_rate": 0.0,
+  "buys": [],
+  "greeting": "Flowers say what people are too shy to. Who are we saying it to today?",
+  "stock": [
+   {
+    "item": "wild_daisy",
+    "price": 30
+   },
+   {
+    "item": "bellflower",
+    "price": 45
+   },
+   {
+    "item": "poppy",
+    "price": 45
+   },
+   {
+    "item": "potted_sunflower",
+    "price": 160,
+    "min_story": 2
+   },
+   {
+    "item": "bouquet",
+    "price": 450,
+    "min_hearts": {
+     "wren": 8
+    },
+    "not_flag": "partner_wren"
+   }
+  ]
+ }
+}

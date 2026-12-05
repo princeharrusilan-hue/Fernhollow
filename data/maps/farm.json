@@ -1,0 +1,1180 @@
+{
+ "id": "farm",
+ "name": "{farm}",
+ "width": 60,
+ "height": 42,
+ "tile": 16,
+ "outdoor": true,
+ "ground": "res://assets/generated/maps/farm_ground.png",
+ "overlay": "res://assets/generated/maps/farm_overlay.png",
+ "solid": [
+  "111111111111111111111111111111111111111111111111111111111111",
+  "111111111111111111111111111111111111111111111111111111111111",
+  "111111111111111111111111111111111111111111111111111111111111",
+  "111000000001111110000000000001111110000000000000000001111111",
+  "111000000001111110000111000001111110000000000000000001111111",
+  "111000000000000000001111100000000000110000000000000000000111",
+  "111000000000000000001111101000110001111000100000000000000111",
+  "111000000000000001011111110001011001111000000000000000000111",
+  "111000000000000001011111111000001011111110000000000100010111",
+  "111001100000000000011001100000000000000000000000000000000111",
+  "111001110000000000100000100000000000000000000000000000000111",
+  "111111111000101001000000000000000000000000000000001000100111",
+  "111001100000100000000000000000100000000000000011100000000111",
+  "111111111110101111110011110000111111100111110011100000000111",
+  "111111111111100000000000000000000000000000000011100010010111",
+  "111111111111100000000000000000000000000000000000000000000111",
+  "111000001111100000000000000000000000000000000000000000000111",
+  "111100000000100000000000000000000000000000000000000001000111",
+  "111000000000100000000000000000000000000000000000000000000111",
+  "111011100010110000000000000000000000000000000000000000000111",
+  "111000001000110000000000000000000000000000000000000000101111",
+  "111000000000000000000000000000000000000000010000000000000000",
+  "111000000000000000000000000000000000000000000000000000000000",
+  "111000000000100000000000000000000000000000000000000000000111",
+  "111001100000100000000000000000000000000000000000000000000111",
+  "111000001100100000000000000000000000000000000011111111111111",
+  "111000000000100000000000000000000000000000001010000000000111",
+  "111111100011100000000000000000000000000000000010111111110111",
+  "111000000011100000000000000000000000000000000010000000000111",
+  "111001100000100000000000000000000000000000000010111111110111",
+  "111000000000101111101111100000011100001111100000000000000111",
+  "111000000110100000000000000000000000000000000000111111110111",
+  "111000001111100000000000000000111100100000000010000000000111",
+  "111000000000100100000000011111111111000010000010111111110111",
+  "111011000000100000000101111111111111010000010010000000000111",
+  "111000001100100000000011111111111111000000000010000100000111",
+  "111000000000100000010011111111111000100000000011111111111111",
+  "111111111111100001000001111111111000000100100000011111100111",
+  "111111111110000000000000000000000000000000000000011111100111",
+  "111111111111111111111000000000000001111111111111111111111111",
+  "111111111111111111111000000000000001111111111111111111111111",
+  "111111111111111111111111111111111111111111111111111111111111"
+ ],
+ "props": [
+  {
+   "tex": "res://assets/generated/buildings/house_red.png",
+   "x": 320,
+   "y": 64,
+   "w": 80,
+   "h": 80,
+   "sort_y": 142,
+   "layer": "sort",
+   "name": "house_red"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/chimneysmoke_02_strip30.png",
+   "x": 326,
+   "y": 43,
+   "w": 10,
+   "h": 30,
+   "sort_y": 73,
+   "layer": "top",
+   "frames": 30,
+   "fps": 10.0
+  },
+  {
+   "tex": "res://assets/placeholder/mailbox.png",
+   "x": 304,
+   "y": 139,
+   "w": 16,
+   "h": 21,
+   "sort_y": 160,
+   "layer": "sort",
+   "name": "mailbox"
+  },
+  {
+   "tex": "res://assets/sunnyside/crops/crate_base.png",
+   "x": 384,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "sort_y": 160,
+   "layer": "sort",
+   "name": "bin"
+  },
+  {
+   "tex": "res://assets/generated/buildings/house_green_b.png",
+   "x": 560,
+   "y": 80,
+   "w": 64,
+   "h": 64,
+   "sort_y": 142,
+   "layer": "sort",
+   "name": "house_green_b"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel.png",
+   "x": 545,
+   "y": 128,
+   "w": 13,
+   "h": 16,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crate_pair.png",
+   "x": 640,
+   "y": 116,
+   "w": 16,
+   "h": 28,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/well.png",
+   "x": 270,
+   "y": 119,
+   "w": 20,
+   "h": 25,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bucket.png",
+   "x": 290,
+   "y": 131,
+   "w": 11,
+   "h": 13,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_daisies.png",
+   "x": 324,
+   "y": 144,
+   "w": 8,
+   "h": 16,
+   "sort_y": 160,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_daisies.png",
+   "x": 372,
+   "y": 144,
+   "w": 8,
+   "h": 16,
+   "sort_y": 160,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 417,
+   "y": 99,
+   "w": 14,
+   "h": 13,
+   "sort_y": 112,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/placeholder/lamp_post.png",
+   "x": 290,
+   "y": 152,
+   "w": 12,
+   "h": 25,
+   "sort_y": 177,
+   "layer": "sort",
+   "name": "lamp"
+  },
+  {
+   "tex": "res://assets/placeholder/lamp_post.png",
+   "x": 386,
+   "y": 152,
+   "w": 12,
+   "h": 25,
+   "sort_y": 177,
+   "layer": "sort",
+   "name": "lamp"
+  },
+  {
+   "tex": "res://assets/placeholder/lamp_post.png",
+   "x": 482,
+   "y": 184,
+   "w": 12,
+   "h": 25,
+   "sort_y": 209,
+   "layer": "sort",
+   "name": "lamp"
+  },
+  {
+   "tex": "res://assets/placeholder/lamp_post.png",
+   "x": 690,
+   "y": 328,
+   "w": 12,
+   "h": 25,
+   "sort_y": 353,
+   "layer": "sort",
+   "name": "lamp"
+  },
+  {
+   "tex": "res://assets/placeholder/lamp_post.png",
+   "x": 738,
+   "y": 456,
+   "w": 12,
+   "h": 25,
+   "sort_y": 481,
+   "layer": "sort",
+   "name": "lamp"
+  },
+  {
+   "tex": "res://assets/placeholder/lamp_post.png",
+   "x": 866,
+   "y": 312,
+   "w": 12,
+   "h": 25,
+   "sort_y": 337,
+   "layer": "sort",
+   "name": "lamp"
+  },
+  {
+   "tex": "res://assets/generated/props/crate_tall.png",
+   "x": 208,
+   "y": 282,
+   "w": 16,
+   "h": 36,
+   "sort_y": 318,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/sign_board.png",
+   "x": 207,
+   "y": 323,
+   "w": 18,
+   "h": 13,
+   "sort_y": 336,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_water.png",
+   "x": 481,
+   "y": 208,
+   "w": 13,
+   "h": 16,
+   "sort_y": 224,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crate_pair.png",
+   "x": 704,
+   "y": 404,
+   "w": 16,
+   "h": 28,
+   "sort_y": 432,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crates_wide.png",
+   "x": 80,
+   "y": 144,
+   "w": 32,
+   "h": 32,
+   "sort_y": 176,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel.png",
+   "x": 113,
+   "y": 160,
+   "w": 13,
+   "h": 16,
+   "sort_y": 176,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/buildings/house_barn.png",
+   "x": 48,
+   "y": 192,
+   "w": 96,
+   "h": 64,
+   "sort_y": 254,
+   "layer": "sort",
+   "name": "house_barn"
+  },
+  {
+   "tex": "res://assets/generated/buildings/house_red_small.png",
+   "x": 128,
+   "y": 208,
+   "w": 64,
+   "h": 64,
+   "sort_y": 270,
+   "layer": "sort",
+   "name": "house_red_small"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_cow_strip4.png",
+   "x": 64,
+   "y": 294,
+   "w": 32,
+   "h": 32,
+   "sort_y": 326,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 3.0,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_cow_strip4.png",
+   "x": 128,
+   "y": 390,
+   "w": 32,
+   "h": 32,
+   "sort_y": 422,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 3.5,
+   "flip": true,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_sheep_01_strip4.png",
+   "x": 80,
+   "y": 454,
+   "w": 32,
+   "h": 32,
+   "sort_y": 486,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_sheep_01_strip4.png",
+   "x": 144,
+   "y": 486,
+   "w": 32,
+   "h": 32,
+   "sort_y": 518,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.2,
+   "flip": true,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_pig_01_strip4.png",
+   "x": 64,
+   "y": 534,
+   "w": 32,
+   "h": 32,
+   "sort_y": 566,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_pig_01_strip4.png",
+   "x": 128,
+   "y": 550,
+   "w": 32,
+   "h": 32,
+   "sort_y": 582,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 3.6,
+   "flip": true,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_chicken_01_strip4.png",
+   "x": 152,
+   "y": 294,
+   "w": 32,
+   "h": 32,
+   "sort_y": 326,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 5.0,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_chicken_01_strip4.png",
+   "x": 120,
+   "y": 310,
+   "w": 32,
+   "h": 32,
+   "sort_y": 342,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.5,
+   "flip": true,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_chicken_01_strip4.png",
+   "x": 88,
+   "y": 294,
+   "w": 32,
+   "h": 32,
+   "sort_y": 326,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.2,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/generated/props/trough.png",
+   "x": 81,
+   "y": 383,
+   "w": 29,
+   "h": 17,
+   "sort_y": 400,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/crates_wide.png",
+   "x": 160,
+   "y": 432,
+   "w": 32,
+   "h": 32,
+   "sort_y": 464,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_water.png",
+   "x": 49,
+   "y": 272,
+   "w": 13,
+   "h": 16,
+   "sort_y": 288,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/town_mill_sail_shadow.png",
+   "x": 724,
+   "y": 221,
+   "w": 80,
+   "h": 32,
+   "sort_y": 253,
+   "layer": "floor",
+   "frames": 9,
+   "fps": 6.0,
+   "name": "windmill_shadow"
+  },
+  {
+   "tex": "res://assets/generated/buildings/town_stone_mill.png",
+   "x": 728,
+   "y": 44,
+   "w": 64,
+   "h": 192,
+   "sort_y": 236,
+   "layer": "sort",
+   "name": "windmill_base"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_windmill_strip9.png",
+   "x": 704,
+   "y": 46,
+   "w": 112,
+   "h": 112,
+   "sort_y": 237,
+   "layer": "sort",
+   "frames": 9,
+   "fps": 6.0,
+   "name": "windmill"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 817,
+   "y": 563,
+   "w": 14,
+   "h": 13,
+   "sort_y": 576,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/stump.png",
+   "x": 335,
+   "y": 546,
+   "w": 17,
+   "h": 14,
+   "sort_y": 560,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_duck_01_strip4.png",
+   "x": 432,
+   "y": 544,
+   "w": 16,
+   "h": 16,
+   "sort_y": 560,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_duck_01_strip4.png",
+   "x": 496,
+   "y": 528,
+   "w": 16,
+   "h": 16,
+   "sort_y": 544,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0,
+   "flip": true,
+   "name": "animal"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_coracle_land.png",
+   "x": 568,
+   "y": 562,
+   "w": 32,
+   "h": 30,
+   "sort_y": 592,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_glint_01_strip6.png",
+   "x": 420,
+   "y": 533,
+   "w": 7,
+   "h": 7,
+   "sort_y": 540,
+   "layer": "floor",
+   "frames": 6,
+   "fps": 5.910812166522144
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_glint_01_strip6.png",
+   "x": 484,
+   "y": 565,
+   "w": 7,
+   "h": 7,
+   "sort_y": 572,
+   "layer": "floor",
+   "frames": 6,
+   "fps": 7.102263503680213
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_glint_01_strip6.png",
+   "x": 468,
+   "y": 533,
+   "w": 7,
+   "h": 7,
+   "sort_y": 540,
+   "layer": "floor",
+   "frames": 6,
+   "fps": 6.741231930513147
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 577,
+   "y": 515,
+   "w": 14,
+   "h": 13,
+   "sort_y": 528,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/rock_big.png",
+   "x": 689,
+   "y": 550,
+   "w": 14,
+   "h": 10,
+   "sort_y": 560,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bench_small.png",
+   "x": 513,
+   "y": 131,
+   "w": 14,
+   "h": 13,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_small.png",
+   "x": 626,
+   "y": 133,
+   "w": 11,
+   "h": 11,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/sign_post.png",
+   "x": 898,
+   "y": 314,
+   "w": 12,
+   "h": 22,
+   "sort_y": 336,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bush_round.png",
+   "x": 268,
+   "y": 173,
+   "w": 24,
+   "h": 21,
+   "sort_y": 194,
+   "layer": "sort",
+   "flip": true
+  },
+  {
+   "tex": "res://assets/generated/props/tree_blossom_02_strip4.png",
+   "x": 666,
+   "y": 70,
+   "w": 28,
+   "h": 43,
+   "sort_y": 113,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/generated/props/bush_berry_red.png",
+   "x": 812,
+   "y": 123,
+   "w": 24,
+   "h": 21,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_02_strip4.png",
+   "x": 874,
+   "y": 102,
+   "w": 28,
+   "h": 43,
+   "sort_y": 145,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_01_strip4.png",
+   "x": 792,
+   "y": 159,
+   "w": 32,
+   "h": 34,
+   "sort_y": 193,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/generated/props/bush_berry_orange.png",
+   "x": 860,
+   "y": 171,
+   "w": 24,
+   "h": 21,
+   "sort_y": 192,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_02_strip4.png",
+   "x": 826,
+   "y": 198,
+   "w": 28,
+   "h": 43,
+   "sort_y": 241,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_01_strip4.png",
+   "x": 872,
+   "y": 207,
+   "w": 32,
+   "h": 34,
+   "sort_y": 241,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_02_strip4.png",
+   "x": 842,
+   "y": 246,
+   "w": 28,
+   "h": 43,
+   "sort_y": 289,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/generated/props/tree_blossom_02_strip4.png",
+   "x": 586,
+   "y": 518,
+   "w": 28,
+   "h": 43,
+   "sort_y": 561,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_01_strip4.png",
+   "x": 232,
+   "y": 511,
+   "w": 32,
+   "h": 34,
+   "sort_y": 545,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_02_strip4.png",
+   "x": 266,
+   "y": 566,
+   "w": 28,
+   "h": 43,
+   "sort_y": 609,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_01_strip4.png",
+   "x": 632,
+   "y": 511,
+   "w": 32,
+   "h": 34,
+   "sort_y": 545,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/sunnyside/elements/spr_deco_tree_02_strip4.png",
+   "x": 666,
+   "y": 566,
+   "w": 28,
+   "h": 43,
+   "sort_y": 609,
+   "layer": "sort",
+   "frames": 4,
+   "fps": 4.0
+  },
+  {
+   "tex": "res://assets/generated/props/bush_berry_red.png",
+   "x": 300,
+   "y": 571,
+   "w": 24,
+   "h": 21,
+   "sort_y": 592,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bush_round.png",
+   "x": 620,
+   "y": 587,
+   "w": 24,
+   "h": 21,
+   "sort_y": 608,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bush_small.png",
+   "x": 224,
+   "y": 177,
+   "w": 16,
+   "h": 15,
+   "sort_y": 192,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bush_berry_orange.png",
+   "x": 460,
+   "y": 107,
+   "w": 24,
+   "h": 21,
+   "sort_y": 128,
+   "layer": "sort"
+  }
+ ],
+ "warps": [
+  {
+   "x": 59,
+   "y": 21,
+   "to": "town",
+   "spawn": "from_farm"
+  },
+  {
+   "x": 59,
+   "y": 22,
+   "to": "town",
+   "spawn": "from_farm2"
+  }
+ ],
+ "doors": [
+  {
+   "x": 21,
+   "y": 8,
+   "to": "house",
+   "spawn": "door",
+   "label": "Farmhouse"
+  },
+  {
+   "x": 36,
+   "y": 8,
+   "locked": "Grandpa's tool shed. Rakes, cobwebs, and a calendar from twenty years ago."
+  }
+ ],
+ "interact": [
+  {
+   "x": 19,
+   "y": 9,
+   "type": "mailbox"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "type": "bin"
+  },
+  {
+   "x": 13,
+   "y": 20,
+   "type": "sign",
+   "text": "{farm} seedbeds. Use the hoe on the marked rows to prepare a tile."
+  },
+  {
+   "x": 4,
+   "y": 19,
+   "type": "animal",
+   "animal": "farm_clover"
+  },
+  {
+   "x": 5,
+   "y": 19,
+   "type": "animal",
+   "animal": "farm_clover"
+  },
+  {
+   "x": 8,
+   "y": 25,
+   "type": "animal",
+   "animal": "farm_daisy"
+  },
+  {
+   "x": 9,
+   "y": 25,
+   "type": "animal",
+   "animal": "farm_daisy"
+  },
+  {
+   "x": 5,
+   "y": 29,
+   "type": "animal",
+   "animal": "farm_puff"
+  },
+  {
+   "x": 6,
+   "y": 29,
+   "type": "animal",
+   "animal": "farm_puff"
+  },
+  {
+   "x": 9,
+   "y": 31,
+   "type": "animal",
+   "animal": "farm_nimbus"
+  },
+  {
+   "x": 10,
+   "y": 31,
+   "type": "animal",
+   "animal": "farm_nimbus"
+  },
+  {
+   "x": 4,
+   "y": 34,
+   "type": "animal",
+   "animal": "farm_truffles"
+  },
+  {
+   "x": 5,
+   "y": 34,
+   "type": "animal",
+   "animal": "farm_truffles"
+  },
+  {
+   "x": 8,
+   "y": 35,
+   "type": "animal",
+   "animal": "farm_biscuit"
+  },
+  {
+   "x": 9,
+   "y": 35,
+   "type": "animal",
+   "animal": "farm_biscuit"
+  },
+  {
+   "x": 10,
+   "y": 19,
+   "type": "animal",
+   "animal": "farm_pepper"
+  },
+  {
+   "x": 7,
+   "y": 17,
+   "type": "egg",
+   "animal": "farm_pepper"
+  },
+  {
+   "x": 8,
+   "y": 20,
+   "type": "animal",
+   "animal": "farm_sage"
+  },
+  {
+   "x": 9,
+   "y": 17,
+   "type": "egg",
+   "animal": "farm_sage"
+  },
+  {
+   "x": 6,
+   "y": 19,
+   "type": "animal",
+   "animal": "farm_nutmeg"
+  },
+  {
+   "x": 11,
+   "y": 17,
+   "type": "egg",
+   "animal": "farm_nutmeg"
+  },
+  {
+   "x": 21,
+   "y": 34,
+   "type": "letter_spot",
+   "letter": "letter_2",
+   "idle_text": "Grandpa's old thinking stump by the pond. Moss has grown over the opening."
+  },
+  {
+   "x": 56,
+   "y": 20,
+   "type": "sign",
+   "text": "Fernhollow is east. Follow the road through the trees."
+  }
+ ],
+ "spawns": {
+  "default": [
+   21,
+   9,
+   "s"
+  ],
+  "door": [
+   21,
+   9,
+   "s"
+  ],
+  "from_town": [
+   57,
+   21,
+   "w"
+  ],
+  "from_town2": [
+   57,
+   22,
+   "w"
+  ]
+ },
+ "spots": {
+  "farm_door": [
+   21,
+   10
+  ],
+  "farm_gate": [
+   55,
+   21
+  ],
+  "farm_field": [
+   29,
+   21
+  ],
+  "farm_pond": [
+   28,
+   31
+  ],
+  "windmill": [
+   47,
+   15
+  ],
+  "end_1": [
+   18,
+   9
+  ],
+  "end_2": [
+   20,
+   11
+  ],
+  "end_3": [
+   22,
+   11
+  ],
+  "end_4": [
+   23,
+   10
+  ],
+  "end_5": [
+   24,
+   11
+  ],
+  "end_6": [
+   22,
+   12
+  ],
+  "end_7": [
+   19,
+   10
+  ],
+  "end_8": [
+   25,
+   10
+  ],
+  "end_player": [
+   21,
+   10
+  ]
+ },
+ "farmable": [
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000001111111111111100111111111111110000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000",
+  "000000000000000000000000000000000000000000000000000000000000"
+ ],
+ "animals": [
+  {
+   "id": "farm_clover",
+   "kind": "cow",
+   "name": "Clover",
+   "x": 4,
+   "y": 19,
+   "w": 2,
+   "farm": true
+  },
+  {
+   "id": "farm_daisy",
+   "kind": "cow",
+   "name": "Daisy",
+   "x": 8,
+   "y": 25,
+   "w": 2,
+   "farm": true
+  },
+  {
+   "id": "farm_puff",
+   "kind": "sheep",
+   "name": "Puff",
+   "x": 5,
+   "y": 29,
+   "w": 2,
+   "farm": true
+  },
+  {
+   "id": "farm_nimbus",
+   "kind": "sheep",
+   "name": "Nimbus",
+   "x": 9,
+   "y": 31,
+   "w": 2,
+   "farm": true
+  },
+  {
+   "id": "farm_truffles",
+   "kind": "pig",
+   "name": "Truffles",
+   "x": 4,
+   "y": 34,
+   "w": 2,
+   "farm": true
+  },
+  {
+   "id": "farm_biscuit",
+   "kind": "pig",
+   "name": "Biscuit",
+   "x": 8,
+   "y": 35,
+   "w": 2,
+   "farm": true
+  },
+  {
+   "id": "farm_pepper",
+   "kind": "chicken",
+   "name": "Pepper",
+   "x": 10,
+   "y": 19,
+   "w": 1,
+   "farm": true,
+   "egg": [
+    7,
+    17
+   ]
+  },
+  {
+   "id": "farm_sage",
+   "kind": "chicken",
+   "name": "Sage",
+   "x": 8,
+   "y": 20,
+   "w": 1,
+   "farm": true,
+   "egg": [
+    9,
+    17
+   ]
+  },
+  {
+   "id": "farm_nutmeg",
+   "kind": "chicken",
+   "name": "Nutmeg",
+   "x": 6,
+   "y": 19,
+   "w": 1,
+   "farm": true,
+   "egg": [
+    11,
+    17
+   ]
+  }
+ ],
+ "overview": "res://assets/generated/maps/farm_overview.png",
+ "music": "farm"
+}

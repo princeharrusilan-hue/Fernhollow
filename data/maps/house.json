@@ -1,0 +1,208 @@
+{
+ "id": "house",
+ "name": "Farmhouse",
+ "width": 18,
+ "height": 12,
+ "tile": 16,
+ "outdoor": false,
+ "ground": "res://assets/generated/maps/house_ground.png",
+ "overlay": "",
+ "solid": [
+  "111111111111111111",
+  "111111111111111111",
+  "111111111111111111",
+  "111111011000111111",
+  "111110000000001111",
+  "111100000001101111",
+  "111100000001111111",
+  "111100000000001111",
+  "111100000000001111",
+  "111111111111111111",
+  "111111111111111111",
+  "111111111111111111"
+ ],
+ "props": [
+  {
+   "tex": "res://assets/generated/props/bed.png",
+   "x": 64,
+   "y": 53,
+   "w": 16,
+   "h": 24,
+   "sort_y": 77,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/dresser.png",
+   "x": 80,
+   "y": 44,
+   "w": 16,
+   "h": 16,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/bookshelf.png",
+   "x": 112,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/cabinet.png",
+   "x": 129,
+   "y": 38,
+   "w": 13,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/candle.png",
+   "x": 85,
+   "y": 41,
+   "w": 5,
+   "h": 9,
+   "sort_y": 50,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/rug_big.png",
+   "x": 131,
+   "y": 82,
+   "w": 41,
+   "h": 42,
+   "sort_y": 124,
+   "layer": "floor"
+  },
+  {
+   "tex": "res://assets/generated/props/table_big.png",
+   "x": 181,
+   "y": 83,
+   "w": 22,
+   "h": 27,
+   "sort_y": 110,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/stool.png",
+   "x": 211,
+   "y": 98,
+   "w": 10,
+   "h": 14,
+   "sort_y": 112,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/picture_b.png",
+   "x": 162,
+   "y": 43,
+   "w": 11,
+   "h": 11,
+   "sort_y": 54,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/pot_daisies.png",
+   "x": 212,
+   "y": 46,
+   "w": 8,
+   "h": 16,
+   "sort_y": 62,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/chest_01_closed.png",
+   "x": 192,
+   "y": 41,
+   "w": 16,
+   "h": 21,
+   "sort_y": 62,
+   "layer": "sort"
+  }
+ ],
+ "warps": [],
+ "doors": [
+  {
+   "x": 9,
+   "y": 9,
+   "to": "farm",
+   "spawn": "door"
+  }
+ ],
+ "interact": [
+  {
+   "x": 4,
+   "y": 3,
+   "type": "bed"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "type": "bed"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "type": "letter_spot",
+   "letter": "letter_1",
+   "idle_text": "Grandpa's old table. One leg is propped up with a seed catalogue."
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "type": "letter_spot",
+   "letter": "letter_1",
+   "idle_text": "Grandpa's old table. One leg is propped up with a seed catalogue."
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "type": "letter_spot",
+   "letter": "letter_1",
+   "idle_text": "Grandpa's old table. One leg is propped up with a seed catalogue."
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "type": "letter_spot",
+   "letter": "letter_1",
+   "idle_text": "Grandpa's old table. One leg is propped up with a seed catalogue."
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "type": "sign",
+   "text": "Grandpa's chest. Inside: mothballs, a pressed larkspur, and a great many seed packets, all empty."
+  }
+ ],
+ "spawns": {
+  "default": [
+   9,
+   8,
+   "n"
+  ],
+  "door": [
+   9,
+   8,
+   "n"
+  ],
+  "bed": [
+   5,
+   4,
+   "s"
+  ]
+ },
+ "spots": {
+  "house_bed": [
+   5,
+   4
+  ],
+  "house_table": [
+   10,
+   6
+  ]
+ },
+ "music": "home"
+}

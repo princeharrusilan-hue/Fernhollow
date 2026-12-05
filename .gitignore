@@ -1,0 +1,15 @@
+.godot/
+tools/.cache/
+__pycache__/
+*.pyc
+
+# Local exports, build settings and private art
+/build/
+*.exe
+*.pck
+*.rar
+/assets/sve_portraits/
+export_credentials.cfg
+.env
+.DS_Store
+Thumbs.db

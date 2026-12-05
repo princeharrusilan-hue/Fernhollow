@@ -1,0 +1,305 @@
+{
+  "_about": "Every item in the game. type: tool | seed | crop | food | gift | bouquet. sell = what the shipping bin pays (0 = cannot be sold). Add an entry here and it works everywhere.",
+ "hoe": {
+  "name": "Hoe",
+  "type": "tool",
+  "tool": "hoe",
+  "icon": "res://assets/sunnyside/ui/shovel.png",
+  "sell": 0,
+  "stack": 1,
+  "desc": "Tills a patch of the field so seeds can be planted."
+ },
+ "watering_can": {
+  "name": "Watering Can",
+  "type": "tool",
+  "tool": "watering_can",
+  "icon": "res://assets/sunnyside/ui/water.png",
+  "sell": 0,
+  "stack": 1,
+  "desc": "Waters tilled soil. Crops only grow on days they were watered."
+ },
+ "hand": {
+  "name": "Hand",
+  "type": "tool",
+  "tool": "hand",
+  "icon": "res://assets/sunnyside/ui/hand_open_02.png",
+  "sell": 0,
+  "stack": 1,
+  "desc": "Picks crops that have finished growing."
+ },
+ "radish_seeds": {
+  "name": "Radish Seeds",
+  "type": "seed",
+  "crop": "radish",
+  "icon": "res://assets/generated/icons/seeds_radish.png",
+  "sell": 7,
+  "desc": "Spring. Ready in 3 days."
+ },
+ "parsnip_seeds": {
+  "name": "Parsnip Seeds",
+  "type": "seed",
+  "crop": "parsnip",
+  "icon": "res://assets/generated/icons/seeds_parsnip.png",
+  "sell": 10,
+  "desc": "Spring. Ready in 4 days."
+ },
+ "carrot_seeds": {
+  "name": "Carrot Seeds",
+  "type": "seed",
+  "crop": "carrot",
+  "icon": "res://assets/generated/icons/seeds_carrot.png",
+  "sell": 12,
+  "desc": "Spring. Ready in 4 days."
+ },
+ "potato_seeds": {
+  "name": "Seed Potatoes",
+  "type": "seed",
+  "crop": "potato",
+  "icon": "res://assets/generated/icons/seeds_potato.png",
+  "sell": 17,
+  "desc": "Spring. Ready in 5 days."
+ },
+ "kale_seeds": {
+  "name": "Kale Seeds",
+  "type": "seed",
+  "crop": "kale",
+  "icon": "res://assets/generated/icons/seeds_kale.png",
+  "sell": 20,
+  "desc": "Spring. Ready in 5 days."
+ },
+ "cauliflower_seeds": {
+  "name": "Cauliflower Seeds",
+  "type": "seed",
+  "crop": "cauliflower",
+  "icon": "res://assets/generated/icons/seeds_cauliflower.png",
+  "sell": 30,
+  "desc": "Spring. Slow: ready in 7 days, but worth it."
+ },
+ "wheat_seeds": {
+  "name": "Wheat Seeds",
+  "type": "seed",
+  "crop": "wheat",
+  "icon": "res://assets/generated/icons/seeds_wheat.png",
+  "sell": 5,
+  "desc": "Autumn. Ready in 3 days."
+ },
+ "beetroot_seeds": {
+  "name": "Beetroot Seeds",
+  "type": "seed",
+  "crop": "beetroot",
+  "icon": "res://assets/generated/icons/seeds_beetroot.png",
+  "sell": 12,
+  "desc": "Autumn. Ready in 4 days."
+ },
+ "cabbage_seeds": {
+  "name": "Cabbage Seeds",
+  "type": "seed",
+  "crop": "cabbage",
+  "icon": "res://assets/generated/icons/seeds_cabbage.png",
+  "sell": 25,
+  "desc": "Autumn. Ready in 6 days."
+ },
+ "sunflower_seeds": {
+  "name": "Sunflower Seeds",
+  "type": "seed",
+  "crop": "sunflower",
+  "icon": "res://assets/generated/icons/seeds_sunflower.png",
+  "sell": 22,
+  "desc": "Autumn. Ready in 6 days. A favourite gift."
+ },
+ "pumpkin_seeds": {
+  "name": "Pumpkin Seeds",
+  "type": "seed",
+  "crop": "pumpkin",
+  "icon": "res://assets/generated/icons/seeds_pumpkin.png",
+  "sell": 35,
+  "desc": "Autumn. Slow: ready in 8 days, and the best earner."
+ },
+ "radish": {
+  "name": "Radish",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/radish_05.png",
+  "sell": 32,
+  "desc": "Crisp and peppery."
+ },
+ "parsnip": {
+  "name": "Parsnip",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/parsnip_05.png",
+  "sell": 45,
+  "desc": "Sweet after a cold night."
+ },
+ "carrot": {
+  "name": "Carrot",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/carrot_05.png",
+  "sell": 55,
+  "desc": "Pulled fresh, still warm from the soil."
+ },
+ "potato": {
+  "name": "Potato",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/potato_05.png",
+  "sell": 80,
+  "desc": "Plain, filling, dependable."
+ },
+ "kale": {
+  "name": "Kale",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/kale_05.png",
+  "sell": 90,
+  "desc": "Dark, crinkled leaves."
+ },
+ "cauliflower": {
+  "name": "Cauliflower",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/cauliflower_05.png",
+  "sell": 160,
+  "desc": "A tight white head, heavy for its size."
+ },
+ "wheat": {
+  "name": "Wheat",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/wheat_05.png",
+  "sell": 26,
+  "desc": "A golden sheaf."
+ },
+ "beetroot": {
+  "name": "Beetroot",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/beetroot_05.png",
+  "sell": 56,
+  "desc": "Stains everything it touches."
+ },
+ "cabbage": {
+  "name": "Cabbage",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/cabbage_05.png",
+  "sell": 130,
+  "desc": "A purple head with squeaky leaves."
+ },
+ "sunflower": {
+  "name": "Sunflower",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/sunflower_05.png",
+  "sell": 105,
+  "desc": "It turned to follow you across the field."
+ },
+ "pumpkin": {
+  "name": "Pumpkin",
+  "type": "crop",
+  "icon": "res://assets/sunnyside/crops/pumpkin_05.png",
+  "sell": 210,
+  "desc": "Round, orange and very pleased with itself."
+ },
+ "bread": {
+  "name": "Crusty Loaf",
+  "type": "food",
+  "energy": 25,
+  "icon": "res://assets/placeholder/icon_bread.png",
+  "sell": 15,
+  "desc": "Eat to restore 25 energy."
+ },
+ "honey_bun": {
+  "name": "Honey Bun",
+  "type": "food",
+  "energy": 40,
+  "icon": "res://assets/placeholder/icon_honey_bun.png",
+  "sell": 28,
+  "desc": "Sticky and warm. Eat to restore 40 energy."
+ },
+ "harvest_pie": {
+  "name": "Harvest Pie",
+  "type": "food",
+  "energy": 70,
+  "icon": "res://assets/placeholder/icon_pie.png",
+  "sell": 55,
+  "desc": "A meal in a crust. Eat to restore 70 energy."
+ },
+ "herbal_tea": {
+  "name": "Herbal Tea",
+  "type": "food",
+  "energy": 15,
+  "icon": "res://assets/placeholder/icon_tea.png",
+  "sell": 10,
+  "desc": "Eat to restore 15 energy. Smells of the hedgerow."
+ },
+ "wild_daisy": {
+  "name": "Wild Daisy",
+  "type": "gift",
+  "icon": "res://assets/generated/props/flower_white.png",
+  "sell": 12,
+  "desc": "A cheerful white flower. A small gift."
+ },
+ "bellflower": {
+  "name": "Bellflower",
+  "type": "gift",
+  "icon": "res://assets/generated/props/flower_blue.png",
+  "sell": 18,
+  "desc": "A blue flower that nods in the wind."
+ },
+ "poppy": {
+  "name": "Poppy",
+  "type": "gift",
+  "icon": "res://assets/generated/props/flower_red.png",
+  "sell": 18,
+  "desc": "Red petals as thin as paper."
+ },
+ "potted_sunflower": {
+  "name": "Potted Sunflower",
+  "type": "gift",
+  "icon": "res://assets/generated/props/pot_sunflower_blue.png",
+  "sell": 60,
+  "desc": "A sunflower in a blue pot. A generous gift."
+ },
+ "bouquet": {
+  "name": "Bouquet",
+  "type": "bouquet",
+  "icon": "res://assets/placeholder/icon_bouquet.png",
+  "sell": 0,
+  "stack": 1,
+  "desc": "Give this to someone you are close to, to tell them how you feel."
+ },
+ "egg": {
+  "name": "Egg",
+  "type": "animal",
+  "icon": "res://assets/generated/icons/egg.png",
+  "sell": 25,
+  "desc": "A fresh egg, still warm."
+ },
+ "large_egg": {
+  "name": "Large Egg",
+  "type": "animal",
+  "icon": "res://assets/generated/icons/large_egg.png",
+  "sell": 45,
+  "desc": "From a very happy chicken."
+ },
+ "milk": {
+  "name": "Milk",
+  "type": "animal",
+  "icon": "res://assets/generated/icons/milk.png",
+  "sell": 60,
+  "desc": "A jug of fresh milk."
+ },
+ "large_milk": {
+  "name": "Large Milk",
+  "type": "animal",
+  "icon": "res://assets/generated/icons/large_milk.png",
+  "sell": 95,
+  "desc": "Creamy milk from a well-loved cow."
+ },
+ "wool": {
+  "name": "Wool",
+  "type": "animal",
+  "icon": "res://assets/generated/icons/wool.png",
+  "sell": 90,
+  "desc": "A soft bundle of wool."
+ },
+ "truffle": {
+  "name": "Truffle",
+  "type": "animal",
+  "icon": "res://assets/generated/icons/truffle.png",
+  "sell": 120,
+  "desc": "A rare treat your pig dug up."
+ }
+}

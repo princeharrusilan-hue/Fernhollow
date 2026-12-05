@@ -1,0 +1,16 @@
+{
+  "_about": "seasons: 0 = Spring, 1 = Autumn. stages = which picture (00-04) to show on each day of growth; the crop advances one entry per watered day and can be picked on the last one. Growth time in days = number of entries minus one.",
+
+  "radish":      {"name": "Radish",      "seed": "radish_seeds",      "produce": "radish",      "yield": 1, "seasons": [0], "stages": [0, 2, 3, 4],                "sprite": "res://assets/sunnyside/crops/radish_"},
+  "parsnip":     {"name": "Parsnip",     "seed": "parsnip_seeds",     "produce": "parsnip",     "yield": 1, "seasons": [0], "stages": [0, 1, 2, 3, 4],             "sprite": "res://assets/sunnyside/crops/parsnip_"},
+  "carrot":      {"name": "Carrot",      "seed": "carrot_seeds",      "produce": "carrot",      "yield": 1, "seasons": [0], "stages": [0, 1, 2, 3, 4],             "sprite": "res://assets/sunnyside/crops/carrot_"},
+  "potato":      {"name": "Potato",      "seed": "potato_seeds",      "produce": "potato",      "yield": 1, "seasons": [0], "stages": [0, 1, 2, 2, 3, 4],          "sprite": "res://assets/sunnyside/crops/potato_"},
+  "kale":        {"name": "Kale",        "seed": "kale_seeds",        "produce": "kale",        "yield": 1, "seasons": [0], "stages": [0, 1, 2, 3, 3, 4],          "sprite": "res://assets/sunnyside/crops/kale_"},
+  "cauliflower": {"name": "Cauliflower", "seed": "cauliflower_seeds", "produce": "cauliflower", "yield": 1, "seasons": [0], "stages": [0, 1, 1, 2, 2, 3, 3, 4],    "sprite": "res://assets/sunnyside/crops/cauliflower_"},
+
+  "wheat":       {"name": "Wheat",       "seed": "wheat_seeds",       "produce": "wheat",       "yield": 2, "seasons": [1], "stages": [0, 2, 3, 4],                "sprite": "res://assets/sunnyside/crops/wheat_"},
+  "beetroot":    {"name": "Beetroot",    "seed": "beetroot_seeds",    "produce": "beetroot",    "yield": 1, "seasons": [1], "stages": [0, 1, 2, 3, 4],             "sprite": "res://assets/sunnyside/crops/beetroot_"},
+  "cabbage":     {"name": "Cabbage",     "seed": "cabbage_seeds",     "produce": "cabbage",     "yield": 1, "seasons": [1], "stages": [0, 1, 1, 2, 3, 3, 4],       "sprite": "res://assets/sunnyside/crops/cabbage_"},
+  "sunflower":   {"name": "Sunflower",   "seed": "sunflower_seeds",   "produce": "sunflower",   "yield": 1, "seasons": [1], "stages": [0, 1, 2, 2, 3, 3, 4],       "sprite": "res://assets/sunnyside/crops/sunflower_"},
+  "pumpkin":     {"name": "Pumpkin",     "seed": "pumpkin_seeds",     "produce": "pumpkin",     "yield": 1, "seasons": [1], "stages": [0, 1, 1, 2, 2, 3, 3, 3, 4], "sprite": "res://assets/sunnyside/crops/pumpkin_"}
+}

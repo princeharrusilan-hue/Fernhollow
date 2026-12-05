@@ -1,0 +1,1 @@
+Fernhollow Signwriter uses the display letters from the title signs and matching new glyphs. Fernhollow Field supplies dialogue, letters, names, and other interface text. Both fonts are in assets/interface/. The font game_font.ttf provides fallback glyphs for characters outside the pixel alphabet. The shared theme is in scripts/ui/ui_kit.gd.

@@ -1,0 +1,255 @@
+{
+ "id": "bakery",
+ "name": "The Warm Crumb",
+ "width": 20,
+ "height": 13,
+ "tile": 16,
+ "outdoor": false,
+ "ground": "res://assets/generated/maps/bakery_ground.png",
+ "overlay": "",
+ "solid": [
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111101100000111111",
+  "11111100000000011111",
+  "11111001111000011111",
+  "11110000000000011111",
+  "11110000000011111111",
+  "11111100000000011111",
+  "11110000000000011111",
+  "11111111111111111111",
+  "11111111111111111111",
+  "11111111111111111111"
+ ],
+ "props": [
+  {
+   "tex": "res://assets/sunnyside/deco/cook_chimney.png",
+   "x": 66,
+   "y": 35,
+   "w": 27,
+   "h": 37,
+   "sort_y": 72,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/cabinet.png",
+   "x": 113,
+   "y": 38,
+   "w": 13,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/drawers.png",
+   "x": 128,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/shelf_open.png",
+   "x": 224,
+   "y": 38,
+   "w": 16,
+   "h": 22,
+   "sort_y": 60,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 112,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_b.png",
+   "x": 128,
+   "y": 73,
+   "w": 16,
+   "h": 25,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_a.png",
+   "x": 144,
+   "y": 71,
+   "w": 16,
+   "h": 27,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/counter_b.png",
+   "x": 160,
+   "y": 73,
+   "w": 16,
+   "h": 25,
+   "sort_y": 98,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/plate_food.png",
+   "x": 116,
+   "y": 76,
+   "w": 7,
+   "h": 8,
+   "sort_y": 84,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/mug_a.png",
+   "x": 148,
+   "y": 76,
+   "w": 7,
+   "h": 8,
+   "sort_y": 84,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/sunnyside/deco/plate_food.png",
+   "x": 164,
+   "y": 76,
+   "w": 7,
+   "h": 8,
+   "sort_y": 84,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/table_cloth.png",
+   "x": 209,
+   "y": 115,
+   "w": 13,
+   "h": 13,
+   "sort_y": 128,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/stool.png",
+   "x": 195,
+   "y": 114,
+   "w": 10,
+   "h": 14,
+   "sort_y": 128,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/stool.png",
+   "x": 227,
+   "y": 114,
+   "w": 10,
+   "h": 14,
+   "sort_y": 128,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/table_cloth.png",
+   "x": 81,
+   "y": 131,
+   "w": 13,
+   "h": 13,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/stool.png",
+   "x": 67,
+   "y": 130,
+   "w": 10,
+   "h": 14,
+   "sort_y": 144,
+   "layer": "sort"
+  },
+  {
+   "tex": "res://assets/generated/props/rug_small.png",
+   "x": 143,
+   "y": 128,
+   "w": 18,
+   "h": 18,
+   "sort_y": 146,
+   "layer": "floor"
+  },
+  {
+   "tex": "res://assets/generated/props/barrel_small.png",
+   "x": 66,
+   "y": 83,
+   "w": 11,
+   "h": 11,
+   "sort_y": 94,
+   "layer": "sort"
+  }
+ ],
+ "warps": [],
+ "doors": [
+  {
+   "x": 9,
+   "y": 10,
+   "to": "town",
+   "spawn": "bakery"
+  }
+ ],
+ "interact": [
+  {
+   "x": 7,
+   "y": 5,
+   "type": "shop",
+   "shop": "bakery"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "type": "shop",
+   "shop": "bakery"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "type": "shop",
+   "shop": "bakery"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "type": "shop",
+   "shop": "bakery"
+  }
+ ],
+ "spawns": {
+  "default": [
+   9,
+   9,
+   "n"
+  ],
+  "door": [
+   9,
+   9,
+   "n"
+  ]
+ },
+ "spots": {
+  "bakery_keeper": [
+   8,
+   4
+  ],
+  "bakery_oven": [
+   6,
+   4
+  ],
+  "bakery_table": [
+   13,
+   8
+  ],
+  "bakery_floor": [
+   9,
+   7
+  ]
+ },
+ "music": "shop"
+}

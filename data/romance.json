@@ -1,0 +1,345 @@
+{
+  "_about": "Romance NPCs. To add another, copy the 'wren' block under a new NPC id (the NPC must also exist in npcs.json with \"romance\": true). gift_tastes override npcs.json. heart_levels name each stage of the relationship. events trigger once, when the player enters 'map' between time[0] and time[1] with at least 'hearts' hearts (and not on 'skip_weekdays'). Step types: say, narrate, choice, emote, face, wait, hearts, flag. Choice options can add or remove 'points' (100 points = 1 heart) and run their own 'then' steps.",
+ "wren": {
+  "gift_tastes": {
+   "loved": [
+    "sunflower",
+    "bellflower"
+   ],
+   "liked": [
+    "wild_daisy",
+    "honey_bun",
+    "wool"
+   ],
+   "disliked": [
+    "radish",
+    "beetroot"
+   ]
+  },
+  "reactions": {
+   "loved": [
+    "#love Oh... {item}. I love these. How did you know? Thank you, {player}.",
+    "#love {item}! I'm going to keep it by my window. Thank you."
+   ],
+   "liked": [
+    "#happy {item}? That's really sweet of you. Thank you.",
+    "#happy Oh, thank you. This made my morning."
+   ],
+   "neutral": [
+    "Oh, for me? Thank you.",
+    "That's kind. Thank you, {player}."
+   ],
+   "disliked": [
+    "#sad Oh. {item}. I... thank you. I'll find a home for it.",
+    "#sad Um. I'm not very fond of {item}. But thank you for thinking of me."
+   ]
+  },
+  "heart_levels": [
+   {
+    "min": 0,
+    "label": "Stranger"
+   },
+   {
+    "min": 2,
+    "label": "Acquaintance"
+   },
+   {
+    "min": 4,
+    "label": "Friend"
+   },
+   {
+    "min": 6,
+    "label": "Close friend"
+   },
+   {
+    "min": 8,
+    "label": "Sweetheart?"
+   }
+  ],
+  "partner_label": "Partner",
+  "events": [
+   {
+    "id": "wren_2",
+    "hearts": 2,
+    "map": "flower_shop",
+    "time": [
+     1000,
+     1600
+    ],
+    "skip_weekdays": [
+     1
+    ],
+    "player_spot": "event_flower_player",
+    "player_face": "e",
+    "npc_spot": "event_flower_npc",
+    "npc_face": "w",
+    "steps": [
+     {
+      "narrate": "Wren is repotting a struggling fern. Soil is everywhere."
+     },
+     {
+      "say": "wren",
+      "text": "#sad Oh! {player}. Don't look at the mess. Please."
+     },
+     {
+      "say": "wren",
+      "text": "This fern came from my mother's balcony. I brought it all the way from the city. It hasn't been happy since."
+     },
+     {
+      "say": "wren",
+      "text": "#unique I think it needed more room. Like me, I suppose. That's why I came to Fernhollow."
+     },
+     {
+      "say": "wren",
+      "text": "#happy ...Sorry. I don't usually say that much at once. Thanks for listening."
+     },
+     {
+      "emote": "wren",
+      "icon": "happy"
+     },
+     {
+      "points": 20
+     }
+    ]
+   },
+   {
+    "id": "wren_4",
+    "hearts": 4,
+    "map": "town",
+    "time": [
+     1800,
+     2100
+    ],
+    "player_spot": "event_river_player",
+    "player_face": "e",
+    "npc_spot": "event_river_npc",
+    "npc_face": "w",
+    "steps": [
+     {
+      "narrate": "Wren is sitting by the river with a sketchbook, drawing the reeds."
+     },
+     {
+      "say": "wren",
+      "text": "#sad Ah! You saw. These are... just doodles."
+     },
+     {
+      "choice": "Wren hugs the sketchbook to her chest.",
+      "speaker": "wren",
+      "options": [
+       {
+        "text": "Your drawings are lovely.",
+        "points": 40,
+        "then": [
+         {
+          "say": "wren",
+          "text": "#love You think so? Nobody's ever... Thank you. I'll draw your farm next. If that's okay."
+         },
+         {
+          "emote": "wren",
+          "icon": "love"
+         }
+        ]
+       },
+       {
+        "text": "Shouldn't you be working?",
+        "points": -30,
+        "then": [
+         {
+          "say": "wren",
+          "text": "#sad The shop closed hours ago. But... you're right, I should go home."
+         },
+         {
+          "emote": "wren",
+          "icon": "stress"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wren_6",
+    "hearts": 6,
+    "map": "farm",
+    "time": [
+     900,
+     1500
+    ],
+    "player_spot": "farm_door",
+    "player_face": "e",
+    "npc_spot": "end_4",
+    "npc_face": "w",
+    "steps": [
+     {
+      "narrate": "Wren is waiting by your farmhouse with a tray of seedlings."
+     },
+     {
+      "say": "wren",
+      "text": "#happy Morning! I hope it's all right that I came by."
+     },
+     {
+      "say": "wren",
+      "text": "Maribel told me your grandfather kept a larkspur bed by the door. These are larkspur seedlings. For you."
+     },
+     {
+      "choice": "She holds out the tray, a little nervously.",
+      "speaker": "wren",
+      "options": [
+       {
+        "text": "Let's plant them together.",
+        "points": 50,
+        "then": [
+         {
+          "narrate": "You kneel side by side and press the seedlings into the soil. Wren hums the whole time."
+         },
+         {
+          "say": "wren",
+          "text": "#love There. Now a little bit of me grows here too. ...That came out sweeter than I meant. I mean it, though."
+         },
+         {
+          "emote": "wren",
+          "icon": "love"
+         }
+        ]
+       },
+       {
+        "text": "Thanks, but I'm too busy today.",
+        "points": -30,
+        "then": [
+         {
+          "say": "wren",
+          "text": "#sad Of course. You have a whole farm. I'll... leave them here."
+         },
+         {
+          "emote": "wren",
+          "icon": "stress"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wren_8",
+    "hearts": 8,
+    "map": "town",
+    "time": [
+     1900,
+     2400
+    ],
+    "player_spot": "event_plaza_player",
+    "player_face": "e",
+    "npc_spot": "plaza_well",
+    "npc_face": "w",
+    "steps": [
+     {
+      "narrate": "The plaza is empty and quiet. Wren is sitting on the edge of the well, looking up at the stars."
+     },
+     {
+      "say": "wren",
+      "text": "#happy {player}. I couldn't sleep. I thought I'd count stars instead of ducks tonight."
+     },
+     {
+      "say": "wren",
+      "text": "#unique When I first came here, I almost left. Three times. I had my bag packed once."
+     },
+     {
+      "say": "wren",
+      "text": "#love I'm glad I stayed. I think... you're part of the reason."
+     },
+     {
+      "choice": "Wren looks at you, then quickly back at the sky.",
+      "speaker": "wren",
+      "options": [
+       {
+        "text": "Stay a while. I'll count with you.",
+        "points": 50,
+        "then": [
+         {
+          "narrate": "You sit beside her. Neither of you counts very well. Neither of you minds."
+         },
+         {
+          "say": "wren",
+          "text": "#love ...Forty-two. Or forty-three. I lost count when you smiled."
+         },
+         {
+          "emote": "wren",
+          "icon": "love"
+         }
+        ]
+       },
+       {
+        "text": "It's late. Goodnight, Wren.",
+        "points": 0,
+        "then": [
+         {
+          "say": "wren",
+          "text": "#happy Goodnight, {player}. ...Thank you for stopping."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "bouquet": {
+   "item": "bouquet",
+   "min_hearts": 8,
+   "flag": "partner_wren",
+   "accept": [
+    {
+     "say": "wren",
+     "text": "#sad Is that... a bouquet? For me?"
+    },
+    {
+     "say": "wren",
+     "text": "#love I've been practising what I'd say if this happened. I've forgotten all of it."
+    },
+    {
+     "say": "wren",
+     "text": "#love Yes. Yes, {player}. I'd like that very much."
+    },
+    {
+     "emote": "wren",
+     "icon": "love"
+    },
+    {
+     "narrate": "Wren is now your partner."
+    }
+   ],
+   "reject": [
+    {
+     "say": "wren",
+     "text": "#sad Oh... I'm flattered, truly. But I don't think I'm ready. Can we keep getting to know each other?"
+    }
+   ],
+   "already": [
+    {
+     "say": "wren",
+     "text": "#love You already have my heart, silly. Keep the flowers in your house, so I see them when I visit."
+    }
+   ]
+  },
+  "partner_greeting": [
+   "#love Hi, love.",
+   "#happy There you are."
+  ],
+  "ending_scene": [
+   {
+    "say": "wren",
+    "text": "#love Every single lantern tonight was for him. And one was for you, from me."
+   },
+   {
+    "say": "wren",
+    "text": "#love Let's grow old on this farm, {player}. Slowly. Like cauliflowers."
+   },
+   {
+    "emote": "wren",
+    "icon": "love"
+   }
+  ]
+ }
+}

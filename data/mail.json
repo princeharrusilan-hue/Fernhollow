@@ -1,0 +1,98 @@
+{
+  "_about": "Letters delivered to the farm mailbox at the start of a day once their conditions are met (each arrives once). Conditions: season, day (exact), min_day (day of the season), min_total_days, min_story, flag, not_flag, min_hearts {npc: n}. 'send_only' letters are only sent by the story (on_enter_mail). Attachments: items [[id, qty]], money.",
+ "welcome": {
+  "from": "Hattie Marlowe",
+  "subject": "Welcome to Fernhollow",
+  "send_only": true,
+  "body": "Dear {player},\n\nWelcome to {farm}! I'm Hattie, an old friend of your grandfather's.\n\nThe town is just east of the farm, follow the path. The General Store sells seeds, the Warm Crumb sells food for when you're tired, and Garrick at Ember & Anvil can improve your tools. Shops open from 9 to 5, and each one closes on one day of the week.\n\nCheck the calendar on the notice board in the plaza for birthdays and the Lantern Fair.\n\nAnd do look around the farmhouse. Ambrose loved hiding things.\n\nWarmly,\nHattie"
+ },
+ "odette_bun": {
+  "from": "Odette",
+  "subject": "A little something",
+  "min_total_days": 3,
+  "body": "Hello dear,\n\nI noticed you working the field from the road. You looked tired! Here's a honey bun. Eat it when your energy runs low.\n\nOdette, The Warm Crumb",
+  "items": [
+   [
+    "honey_bun",
+    1
+   ]
+  ]
+ },
+ "garrick_tools": {
+  "from": "Garrick",
+  "subject": "Tools",
+  "min_total_days": 5,
+  "body": "Farmer,\n\nYour grandfather's hoe is older than you. A copper one costs you less energy every swing. 600g. Come by.\n\nGarrick"
+ },
+ "fenwick_tip": {
+  "from": "Fenwick",
+  "subject": "Seasons",
+  "season": 0,
+  "min_day": 10,
+  "body": "Kid,\n\nSpring crops don't survive the turn to Autumn. Anything still in the ground when the season changes dies. Plan for it.\n\nFenwick"
+ },
+ "bram_autumn": {
+  "from": "Bram",
+  "subject": "Autumn seeds are in!",
+  "season": 1,
+  "day": 1,
+  "body": "Hello neighbour!\n\nThe Autumn seed shipment has arrived! Wheat, beetroot and more. Pumpkins and cabbages too, for the ambitious farmer.\n\nYours in commerce,\nBram, Fernhollow General"
+ },
+ "hattie_first_harvest": {
+  "from": "Hattie Marlowe",
+  "subject": "Your first harvest!",
+  "send_only": true,
+  "body": "Dear {player},\n\nTobin saw you pulling your first crop and told the whole town before lunch.\n\nAmbrose used to sit on the old stump by your pond when he had something to celebrate. You might take a look there.\n\nHattie"
+ },
+ "hattie_fair_invite": {
+  "from": "Hattie Marlowe",
+  "subject": "The Lantern Fair",
+  "send_only": true,
+  "body": "Dear {player},\n\nThe whole town is talking about how well the farm is doing.\n\nThe Lantern Fair is held on Autumn 7 in the plaza, from 10 in the morning until late. The shops close for the day and everyone comes. Please come. I have something of Ambrose's that I promised to give you there.\n\nAlso, he spent a great deal of time leaning over the plaza well. I always wondered why.\n\nHattie"
+ },
+ "wren_daisy": {
+  "from": "Wren",
+  "subject": "(a small note)",
+  "min_hearts": {
+   "wren": 3
+  },
+  "body": "{player},\n\nThis daisy was growing by the shop door and I thought of you. That's all. I hope it's not strange.\n\n- Wren",
+  "items": [
+   [
+    "wild_daisy",
+    1
+   ]
+  ]
+ },
+ "wren_partner": {
+  "from": "Wren",
+  "subject": "Good morning",
+  "flag": "partner_wren",
+  "body": "{player},\n\nI woke up smiling and it took me a moment to remember why.\n\nCome by the river tonight?\n\nYours,\nWren",
+  "items": [
+   [
+    "bellflower",
+    1
+   ]
+  ]
+ },
+ "tobin_hello": {
+  "from": "Tobin",
+  "subject": "Fence check!",
+  "min_total_days": 8,
+  "body": "Hey!\n\nWalked past your farm. Fences look great. Field looks great. You look like you need a nap.\n\nIf anything breaks, I'm your guy.\n\nTobin"
+ },
+ "ending_thanks": {
+  "from": "Hattie Marlowe",
+  "subject": "Thank you — and well done",
+  "send_only": true,
+  "body": "Dear {player},\n\nYou found every one of Ambrose's letters. You planted a bare field, fed his animals, sat through the Lantern Fair with the rest of us, and made {farm} a home again. He knew you would.\n\nThis is where your grandfather's story closes — but yours goes on. The seasons will keep turning, the soil is still yours to work, and the whole of Fernhollow is glad you came.\n\nThank you for playing. From all of us here: welcome home.\n\nWith love,\nHattie and everyone in Fernhollow",
+  "money": 1000
+ },
+ "hattie_animals": {
+  "from": "Hattie Marlowe",
+  "subject": "Ambrose's animals",
+  "min_total_days": 2,
+  "body": "Dear {player},\n\nI forgot to say: Ambrose's animals came with the farm. Clover and Daisy the cows, the sheep, the pigs, and three very opinionated chickens.\n\nPet each of them every day (stand next to them and press E). Animals that were looked after the day before give you something the next morning: the chickens leave eggs by the coop, the cows can be milked, the sheep sheared now and then, and the pigs sometimes dig up truffles. Happy animals give large eggs and milk.\n\nBram at the General Store will buy all of it, or put it in your shipping bin.\n\nHattie"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "_about": "Farm animals. Each kind says what it gives and how. collect: 'ground' = the product appears on the ground near the animal each morning (eggs); 'animal' = press E on the animal to take it (milk, wool, truffles). every_days: how often it produces. chance: odds of producing on a due day. Animals only produce if they were petted the day before. 'large' is given instead of 'product' once the animal has at least large_at_hearts hearts. The animals themselves (names, positions) are placed in data/maps/farm.json by tools/build_maps.py.",
+
+  "max_hearts": 5,
+  "points_per_heart": 200,
+  "pet_points": 30,
+  "collect_points": 5,
+  "neglect_points": -20,
+  "large_at_hearts": 3,
+
+  "kinds": {
+    "chicken": {"name": "Chicken", "product": "egg", "large": "large_egg", "collect": "ground", "every_days": 1, "chance": 1.0,
+                "pet": ["{name} clucks and fluffs up her feathers.", "{name} pecks at your boot affectionately."],
+                "take": "You pick up {item}."},
+    "cow": {"name": "Cow", "product": "milk", "large": "large_milk", "collect": "animal", "every_days": 1, "chance": 1.0,
+            "pet": ["{name} gives a low, contented moo.", "{name} leans into your hand."],
+            "take": "You milk {name}. +1 {item}"},
+    "sheep": {"name": "Sheep", "product": "wool", "large": "", "collect": "animal", "every_days": 3, "chance": 1.0,
+              "pet": ["{name} bleats happily.", "{name} is very soft."],
+              "take": "You shear {name}. +1 {item}"},
+    "pig": {"name": "Pig", "product": "truffle", "large": "", "collect": "animal", "every_days": 1, "chance": 0.4,
+            "pet": ["{name} oinks and wiggles.", "{name} snuffles your pocket for snacks."],
+            "take": "{name} snuffles up a truffle for you! +1 {item}"}
+  },
+
+  "town_pet": ["{name} seems to like you.", "{name} belongs to the townsfolk, but enjoys the attention."]
+}

@@ -1,0 +1,262 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/title.gd" id="title"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/dawn.png" id="dawn"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/clouds.png" id="clouds"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/valley.png" id="valley"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/meadow.png" id="meadow"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/wordmark.png" id="wordmark"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/actions.png" id="actions"]
+[ext_resource type="Texture2D" path="res://assets/generated/title/utilities.png" id="utilities"]
+[ext_resource type="Texture2D" path="res://assets/sunnyside/elements/spr_deco_windmill_strip9.png" id="sails"]
+[ext_resource type="Texture2D" path="res://assets/sunnyside/elements/chimneysmoke_02_strip30.png" id="smoke"]
+[ext_resource type="Texture2D" path="res://assets/sunnyside/elements/spr_deco_cow_strip4.png" id="cow"]
+[ext_resource type="Texture2D" path="res://assets/sunnyside/elements/spr_deco_chicken_01_strip4.png" id="hen"]
+[ext_resource type="Texture2D" path="res://assets/sunnyside/elements/spr_deco_glint_01_strip6.png" id="shine"]
+
+[sub_resource type="AtlasTexture" id="Normal_NewGame"]
+atlas = ExtResource("actions")
+region = Rect2(0, 0, 74, 43)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Normal_LoadGame"]
+atlas = ExtResource("actions")
+region = Rect2(74, 0, 74, 43)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Normal_Options"]
+atlas = ExtResource("actions")
+region = Rect2(148, 0, 74, 43)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Normal_ExitGame"]
+atlas = ExtResource("actions")
+region = Rect2(222, 0, 74, 43)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Normal_Credits"]
+atlas = ExtResource("utilities")
+region = Rect2(0, 0, 58, 16)
+filter_clip = true
+
+[node name="Title" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+clip_contents = true
+script = ExtResource("title")
+
+[node name="Stage" type="Control" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture_filter = 1
+clip_contents = true
+
+[node name="Sky" type="Sprite2D" parent="Stage"]
+position = Vector2(0, 0)
+texture = ExtResource("dawn")
+centered = false
+
+[node name="Clouds" type="Node2D" parent="Stage"]
+
+[node name="Cloud1" type="Sprite2D" parent="Stage/Clouds"]
+position = Vector2(-26, 22)
+texture = ExtResource("clouds")
+centered = false
+hframes = 3
+frame = 0
+
+[node name="Cloud2" type="Sprite2D" parent="Stage/Clouds"]
+position = Vector2(105, -1)
+texture = ExtResource("clouds")
+centered = false
+hframes = 3
+frame = 2
+
+[node name="Cloud3" type="Sprite2D" parent="Stage/Clouds"]
+position = Vector2(387, 12)
+texture = ExtResource("clouds")
+centered = false
+hframes = 3
+frame = 1
+
+[node name="Cloud4" type="Sprite2D" parent="Stage/Clouds"]
+position = Vector2(274, 69)
+texture = ExtResource("clouds")
+centered = false
+hframes = 3
+frame = 2
+
+[node name="Cloud5" type="Sprite2D" parent="Stage/Clouds"]
+position = Vector2(7, 72)
+texture = ExtResource("clouds")
+centered = false
+hframes = 3
+frame = 1
+
+[node name="Valley" type="Sprite2D" parent="Stage"]
+position = Vector2(0, 0)
+texture = ExtResource("valley")
+centered = false
+
+[node name="Farm" type="Node2D" parent="Stage"]
+
+[node name="Sails" type="Sprite2D" parent="Stage/Farm"]
+position = Vector2(44, 105)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("sails")
+centered = false
+hframes = 9
+frame = 3
+
+[node name="Smoke" type="Sprite2D" parent="Stage/Farm"]
+position = Vector2(381, 116)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("smoke")
+centered = false
+hframes = 30
+frame = 10
+
+[node name="WaterShine" type="Sprite2D" parent="Stage/Farm"]
+position = Vector2(227, 163)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("shine")
+centered = false
+hframes = 6
+frame = 2
+
+[node name="Cow" type="Sprite2D" parent="Stage/Farm"]
+position = Vector2(289, 179)
+texture = ExtResource("cow")
+centered = false
+hframes = 4
+frame = 1
+
+[node name="Hen" type="Sprite2D" parent="Stage/Farm"]
+position = Vector2(113, 184)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("hen")
+centered = false
+hframes = 4
+frame = 1
+
+[node name="Foreground" type="Sprite2D" parent="Stage"]
+position = Vector2(0, 0)
+texture = ExtResource("meadow")
+centered = false
+
+[node name="Wordmark" type="Sprite2D" parent="Stage"]
+position = Vector2(10, 9)
+texture = ExtResource("wordmark")
+centered = false
+
+[node name="Actions" type="Control" parent="Stage"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+
+[node name="NewGame" type="TextureButton" parent="Stage/Actions"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 74.0
+offset_top = 208.0
+offset_right = 148.0
+offset_bottom = 251.0
+tooltip_text = "Start a new farm"
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("Normal_NewGame")
+
+[node name="LoadGame" type="TextureButton" parent="Stage/Actions"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 160.0
+offset_top = 208.0
+offset_right = 234.0
+offset_bottom = 251.0
+tooltip_text = "Load your saved farm"
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("Normal_LoadGame")
+
+[node name="Options" type="TextureButton" parent="Stage/Actions"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 246.0
+offset_top = 208.0
+offset_right = 320.0
+offset_bottom = 251.0
+tooltip_text = "Game options"
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("Normal_Options")
+
+[node name="ExitGame" type="TextureButton" parent="Stage/Actions"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 332.0
+offset_top = 208.0
+offset_right = 406.0
+offset_bottom = 251.0
+tooltip_text = "Exit Fernhollow"
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("Normal_ExitGame")
+
+[node name="Credits" type="TextureButton" parent="Stage/Actions"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 410.0
+offset_top = 251.0
+offset_right = 468.0
+offset_bottom = 267.0
+tooltip_text = "Credits"
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("Normal_Credits")
+
+[node name="SavedFarm" type="Label" parent="Stage"]
+visible = false
+layout_mode = 0
+offset_left = 10.0
+offset_top = 251.0
+offset_right = 200.0
+offset_bottom = 267.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.98, 0.92, 0.77, 1)
+theme_override_colors/font_shadow_color = Color(0.11, 0.22, 0.18, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 1
+horizontal_alignment = 2
+vertical_alignment = 1
+text_overrun_behavior = 3
+clip_text = true
+
+[node name="SaveDate" type="Label" parent="Stage"]
+visible = false
+layout_mode = 0
+offset_left = 207.0
+offset_top = 251.0
+offset_right = 402.0
+offset_bottom = 267.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 9
+theme_override_colors/font_color = Color(0.98, 0.92, 0.77, 1)
+theme_override_colors/font_shadow_color = Color(0.11, 0.22, 0.18, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 1
+horizontal_alignment = 0
+vertical_alignment = 1
+text_overrun_behavior = 3
+clip_text = true

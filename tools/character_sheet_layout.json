@@ -1,0 +1,107 @@
+{
+ "cell": [
+  64,
+  48
+ ],
+ "feet": [
+  32,
+  39
+ ],
+ "rows": {
+  "idle_s": {
+   "row": 0,
+   "frames": 4,
+   "fps": 5.0
+  },
+  "idle_se": {
+   "row": 1,
+   "frames": 4,
+   "fps": 5.0
+  },
+  "idle_ne": {
+   "row": 2,
+   "frames": 4,
+   "fps": 5.0
+  },
+  "idle_n": {
+   "row": 3,
+   "frames": 4,
+   "fps": 5.0
+  },
+  "walk_s": {
+   "row": 4,
+   "frames": 8,
+   "fps": 10.0
+  },
+  "walk_se": {
+   "row": 5,
+   "frames": 8,
+   "fps": 10.0
+  },
+  "walk_ne": {
+   "row": 6,
+   "frames": 8,
+   "fps": 10.0
+  },
+  "walk_n": {
+   "row": 7,
+   "frames": 8,
+   "fps": 10.0
+  },
+  "dig": {
+   "row": 8,
+   "frames": 13,
+   "fps": 13.33
+  },
+  "water": {
+   "row": 9,
+   "frames": 5,
+   "fps": 13.33
+  },
+  "doing": {
+   "row": 10,
+   "frames": 8,
+   "fps": 13.33
+  }
+ },
+ "characters": {
+  "player": {
+   "hair": "bowl"
+  },
+  "wren": {
+   "hair": "long"
+  },
+  "hattie": {
+   "hair": "curly"
+  },
+  "tobin": {
+   "hair": "short"
+  },
+  "fenwick": {
+   "hair": "short"
+  },
+  "bram": {
+   "hair": "mop"
+  },
+  "odette": {
+   "hair": "curly"
+  },
+  "garrick": {
+   "hair": "spikey"
+  },
+  "maribel": {
+   "hair": "long"
+  }
+ },
+ "hframes": 13,
+ "vframes": 11,
+ "player_styles": [
+  "bowl",
+  "short",
+  "mop",
+  "spikey",
+  "curly",
+  "long",
+  "bald"
+ ]
+}

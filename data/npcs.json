@@ -1,0 +1,881 @@
+{
+  "_about": "Villagers. schedule: list of [time HHMM, map, spot, facing]. map \"\" = indoors at home (not visible). Spots are named in data/maps/<map>.json. Optional schedules: 'closed_day' (used on the weekday the NPC's shop is shut), 'weekday_N' (0 = Monday), 'festival' (fair days). birthday: [season, day]. optional portrait = sheet of 64x64 expressions (0 neutral, 1 happy, 2 sad, 3 unique, 4 love, 5 angry). The public project uses portrait_small for every expression.",
+ "wren": {
+  "name": "Wren",
+  "role": "Florist's apprentice",
+  "sprite": "res://assets/generated/characters/wren.png",
+  "portrait_small": "res://assets/generated/portraits/wren.png",
+  "birthday": [
+   0,
+   9
+  ],
+  "romance": true,
+  "closed_weekday": 1,
+  "gifts": {
+   "loved": [
+    "sunflower",
+    "bellflower"
+   ],
+   "liked": [
+    "wild_daisy",
+    "honey_bun"
+   ],
+   "disliked": [
+    "radish",
+    "beetroot"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     830,
+     "town",
+     "wren_door",
+     "s"
+    ],
+    [
+     900,
+     "flower_shop",
+     "flower_work",
+     "n"
+    ],
+    [
+     1300,
+     "town",
+     "plaza_bench_w",
+     "s"
+    ],
+    [
+     1500,
+     "flower_shop",
+     "flower_work",
+     "n"
+    ],
+    [
+     1800,
+     "town",
+     "river_bench",
+     "e"
+    ],
+    [
+     2100,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "closed_day": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     900,
+     "town",
+     "flower_garden",
+     "n"
+    ],
+    [
+     1400,
+     "town",
+     "east_bank",
+     "s"
+    ],
+    [
+     1800,
+     "town",
+     "river_bench",
+     "e"
+    ],
+    [
+     2100,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_2",
+     "w"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "hattie": {
+  "name": "Hattie",
+  "role": "Retired schoolteacher",
+  "sprite": "res://assets/generated/characters/hattie.png",
+  "portrait_small": "res://assets/generated/portraits/hattie.png",
+  "birthday": [
+   0,
+   4
+  ],
+  "gifts": {
+   "loved": [
+    "cauliflower",
+    "herbal_tea"
+   ],
+   "liked": [
+    "potted_sunflower",
+    "harvest_pie",
+    "kale"
+   ],
+   "disliked": [
+    "wheat"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     800,
+     "town",
+     "hattie_door",
+     "s"
+    ],
+    [
+     900,
+     "town",
+     "plaza_board",
+     "n"
+    ],
+    [
+     1200,
+     "town",
+     "school_door",
+     "s"
+    ],
+    [
+     1500,
+     "town",
+     "plaza_bench_e",
+     "s"
+    ],
+    [
+     1800,
+     "town",
+     "hattie_door",
+     "s"
+    ],
+    [
+     2000,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "weekday_5": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     900,
+     "town",
+     "plaza_statue",
+     "n"
+    ],
+    [
+     1100,
+     "bakery",
+     "bakery_table",
+     "w"
+    ],
+    [
+     1400,
+     "town",
+     "park_pond",
+     "n"
+    ],
+    [
+     1800,
+     "town",
+     "hattie_door",
+     "s"
+    ],
+    [
+     2000,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_1",
+     "e"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "tobin": {
+  "name": "Tobin",
+  "role": "Carpenter",
+  "sprite": "res://assets/generated/characters/tobin.png",
+  "portrait_small": "res://assets/generated/portraits/tobin.png",
+  "birthday": [
+   1,
+   3
+  ],
+  "gifts": {
+   "loved": [
+    "harvest_pie",
+    "pumpkin"
+   ],
+   "liked": [
+    "bread",
+    "potato",
+    "honey_bun",
+    "milk"
+   ],
+   "disliked": [
+    "bellflower",
+    "poppy"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     700,
+     "town",
+     "tobin_door",
+     "s"
+    ],
+    [
+     800,
+     "town",
+     "granary",
+     "n"
+    ],
+    [
+     1200,
+     "bakery",
+     "bakery_table",
+     "w"
+    ],
+    [
+     1300,
+     "town",
+     "smithy_anvil",
+     "e"
+    ],
+    [
+     1700,
+     "town",
+     "plaza_e",
+     "w"
+    ],
+    [
+     2000,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "weekday_6": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "windmill",
+     "n"
+    ],
+    [
+     1400,
+     "town",
+     "plaza_n",
+     "s"
+    ],
+    [
+     1700,
+     "town",
+     "meadow",
+     "s"
+    ],
+    [
+     1900,
+     "town",
+     "tobin_door",
+     "s"
+    ],
+    [
+     2100,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_3",
+     "w"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "fenwick": {
+  "name": "Fenwick",
+  "role": "Fisherman",
+  "sprite": "res://assets/generated/characters/fenwick.png",
+  "portrait_small": "res://assets/generated/portraits/fenwick.png",
+  "birthday": [
+   1,
+   11
+  ],
+  "gifts": {
+   "loved": [
+    "potato",
+    "harvest_pie"
+   ],
+   "liked": [
+    "bread",
+    "carrot",
+    "cabbage",
+    "truffle"
+   ],
+   "disliked": [
+    "wild_daisy",
+    "potted_sunflower"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "town",
+     "river_fish",
+     "e"
+    ],
+    [
+     1400,
+     "general_store",
+     "store_browse",
+     "n"
+    ],
+    [
+     1600,
+     "town",
+     "river_oak",
+     "e"
+    ],
+    [
+     1730,
+     "town",
+     "meadow",
+     "s"
+    ],
+    [
+     1900,
+     "town",
+     "fenwick_door",
+     "s"
+    ],
+    [
+     2100,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "town",
+     "river_fish",
+     "e"
+    ],
+    [
+     1100,
+     "town",
+     "fair_4",
+     "w"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "bram": {
+  "name": "Bram",
+  "role": "Shopkeeper, Fernhollow General",
+  "sprite": "res://assets/generated/characters/bram.png",
+  "portrait_small": "res://assets/generated/portraits/bram.png",
+  "birthday": [
+   0,
+   12
+  ],
+  "shop": "general_store",
+  "closed_weekday": 2,
+  "gifts": {
+   "loved": [
+    "pumpkin",
+    "cauliflower"
+   ],
+   "liked": [
+    "carrot",
+    "parsnip"
+   ],
+   "disliked": [
+    "herbal_tea"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     830,
+     "general_store",
+     "store_keeper",
+     "s"
+    ],
+    [
+     1700,
+     "general_store",
+     "store_floor",
+     "e"
+    ],
+    [
+     1800,
+     "town",
+     "plaza_w",
+     "e"
+    ],
+    [
+     2000,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "closed_day": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "park_pond",
+     "n"
+    ],
+    [
+     1500,
+     "town",
+     "plaza_n",
+     "s"
+    ],
+    [
+     2000,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_5",
+     "e"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "odette": {
+  "name": "Odette",
+  "role": "Baker, The Warm Crumb",
+  "sprite": "res://assets/generated/characters/odette.png",
+  "portrait_small": "res://assets/generated/portraits/odette.png",
+  "birthday": [
+   1,
+   5
+  ],
+  "shop": "bakery",
+  "closed_weekday": 0,
+  "gifts": {
+   "loved": [
+    "wheat",
+    "pumpkin",
+    "large_egg"
+   ],
+   "liked": [
+    "carrot",
+    "potato",
+    "beetroot",
+    "egg",
+    "milk"
+   ],
+   "disliked": [
+    "kale"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "bakery",
+     "bakery_oven",
+     "n"
+    ],
+    [
+     830,
+     "bakery",
+     "bakery_keeper",
+     "s"
+    ],
+    [
+     1700,
+     "bakery",
+     "bakery_oven",
+     "n"
+    ],
+    [
+     1900,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "closed_day": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "orchard",
+     "n"
+    ],
+    [
+     1500,
+     "town",
+     "south_lane",
+     "s"
+    ],
+    [
+     1900,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_6",
+     "w"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "garrick": {
+  "name": "Garrick",
+  "role": "Blacksmith, Ember & Anvil",
+  "sprite": "res://assets/generated/characters/garrick.png",
+  "portrait_small": "res://assets/generated/portraits/garrick.png",
+  "birthday": [
+   0,
+   6
+  ],
+  "shop": "blacksmith",
+  "closed_weekday": 6,
+  "gifts": {
+   "loved": [
+    "harvest_pie",
+    "honey_bun"
+   ],
+   "liked": [
+    "bread",
+    "cabbage",
+    "large_milk"
+   ],
+   "disliked": [
+    "wild_daisy",
+    "sunflower"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "blacksmith",
+     "smith_anvil",
+     "e"
+    ],
+    [
+     830,
+     "blacksmith",
+     "smith_keeper",
+     "s"
+    ],
+    [
+     1700,
+     "blacksmith",
+     "smith_anvil",
+     "e"
+    ],
+    [
+     1900,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "closed_day": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1100,
+     "town",
+     "east_bank",
+     "w"
+    ],
+    [
+     1600,
+     "town",
+     "plaza_s",
+     "n"
+    ],
+    [
+     1900,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_7",
+     "n"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ },
+ "maribel": {
+  "name": "Maribel",
+  "role": "Florist, Petal & Stem",
+  "sprite": "res://assets/generated/characters/maribel.png",
+  "portrait_small": "res://assets/generated/portraits/maribel.png",
+  "birthday": [
+   1,
+   13
+  ],
+  "shop": "flower_shop",
+  "closed_weekday": 1,
+  "gifts": {
+   "loved": [
+    "potted_sunflower",
+    "poppy"
+   ],
+   "liked": [
+    "sunflower",
+    "wild_daisy",
+    "herbal_tea",
+    "wool"
+   ],
+   "disliked": [
+    "radish"
+   ]
+  },
+  "schedule": {
+   "default": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     830,
+     "flower_shop",
+     "flower_keeper",
+     "s"
+    ],
+    [
+     1700,
+     "flower_shop",
+     "flower_floor",
+     "n"
+    ],
+    [
+     1800,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "closed_day": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "flower_garden",
+     "n"
+    ],
+    [
+     1500,
+     "town",
+     "flower_door",
+     "s"
+    ],
+    [
+     1800,
+     "",
+     "",
+     "s"
+    ]
+   ],
+   "festival": [
+    [
+     600,
+     "",
+     "",
+     "s"
+    ],
+    [
+     1000,
+     "town",
+     "fair_8",
+     "s"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "s"
+    ]
+   ]
+  }
+ }
+}

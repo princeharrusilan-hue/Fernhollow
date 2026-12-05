@@ -1,0 +1,1118 @@
+{
+ "props": {
+  "bed": {
+   "size": [
+    16,
+    24
+   ],
+   "tileset_box": [
+    624,
+    528,
+    640,
+    560
+   ]
+  },
+  "bookshelf": {
+   "size": [
+    16,
+    22
+   ],
+   "tileset_box": [
+    672,
+    528,
+    688,
+    560
+   ]
+  },
+  "shelf_open": {
+   "size": [
+    16,
+    22
+   ],
+   "tileset_box": [
+    688,
+    528,
+    704,
+    560
+   ]
+  },
+  "drawers": {
+   "size": [
+    16,
+    22
+   ],
+   "tileset_box": [
+    704,
+    528,
+    720,
+    560
+   ]
+  },
+  "bookshelf_b": {
+   "size": [
+    16,
+    22
+   ],
+   "tileset_box": [
+    720,
+    528,
+    736,
+    560
+   ]
+  },
+  "cabinet": {
+   "size": [
+    13,
+    22
+   ],
+   "tileset_box": [
+    736,
+    528,
+    752,
+    560
+   ]
+  },
+  "dresser": {
+   "size": [
+    16,
+    16
+   ],
+   "tileset_box": [
+    752,
+    528,
+    768,
+    560
+   ]
+  },
+  "table_cloth": {
+   "size": [
+    13,
+    13
+   ],
+   "tileset_box": [
+    768,
+    528,
+    784,
+    560
+   ]
+  },
+  "bench_small": {
+   "size": [
+    14,
+    13
+   ],
+   "tileset_box": [
+    784,
+    539,
+    798,
+    552
+   ]
+  },
+  "stool": {
+   "size": [
+    10,
+    14
+   ],
+   "tileset_box": [
+    800,
+    538,
+    810,
+    552
+   ]
+  },
+  "vase_blue": {
+   "size": [
+    10,
+    11
+   ],
+   "tileset_box": [
+    739,
+    517,
+    749,
+    528
+   ]
+  },
+  "vase_orange": {
+   "size": [
+    10,
+    12
+   ],
+   "tileset_box": [
+    754,
+    516,
+    764,
+    528
+   ]
+  },
+  "vase_tall": {
+   "size": [
+    10,
+    11
+   ],
+   "tileset_box": [
+    771,
+    517,
+    781,
+    528
+   ]
+  },
+  "pot_grey": {
+   "size": [
+    7,
+    6
+   ],
+   "tileset_box": [
+    789,
+    522,
+    796,
+    528
+   ]
+  },
+  "pot_blue": {
+   "size": [
+    10,
+    6
+   ],
+   "tileset_box": [
+    803,
+    522,
+    813,
+    528
+   ]
+  },
+  "pot_sunflower": {
+   "size": [
+    12,
+    15
+   ],
+   "tileset_box": [
+    819,
+    512,
+    831,
+    527
+   ]
+  },
+  "pot_sunflower_blue": {
+   "size": [
+    12,
+    17
+   ],
+   "tileset_box": [
+    835,
+    511,
+    847,
+    528
+   ]
+  },
+  "pot_daisies": {
+   "size": [
+    8,
+    16
+   ],
+   "tileset_box": [
+    853,
+    512,
+    861,
+    528
+   ]
+  },
+  "daisies": {
+   "size": [
+    8,
+    12
+   ],
+   "tileset_box": [
+    869,
+    513,
+    877,
+    525
+   ]
+  },
+  "mug_a": {
+   "size": [
+    7,
+    8
+   ],
+   "tileset_box": [
+    818,
+    536,
+    825,
+    544
+   ]
+  },
+  "herb": {
+   "size": [
+    7,
+    8
+   ],
+   "tileset_box": [
+    834,
+    536,
+    841,
+    544
+   ]
+  },
+  "picture_a": {
+   "size": [
+    9,
+    9
+   ],
+   "tileset_box": [
+    852,
+    533,
+    861,
+    542
+   ]
+  },
+  "picture_b": {
+   "size": [
+    11,
+    11
+   ],
+   "tileset_box": [
+    867,
+    531,
+    878,
+    542
+   ]
+  },
+  "mug_b": {
+   "size": [
+    5,
+    9
+   ],
+   "tileset_box": [
+    824,
+    551,
+    829,
+    560
+   ]
+  },
+  "candle": {
+   "size": [
+    5,
+    9
+   ],
+   "tileset_box": [
+    841,
+    550,
+    846,
+    559
+   ]
+  },
+  "mirror": {
+   "size": [
+    10,
+    12
+   ],
+   "tileset_box": [
+    851,
+    546,
+    861,
+    558
+   ]
+  },
+  "bucket_blue": {
+   "size": [
+    8,
+    11
+   ],
+   "tileset_box": [
+    868,
+    547,
+    876,
+    558
+   ]
+  },
+  "table_tall": {
+   "size": [
+    12,
+    26
+   ],
+   "tileset_box": [
+    626,
+    564,
+    638,
+    590
+   ]
+  },
+  "rug_big": {
+   "size": [
+    41,
+    42
+   ],
+   "tileset_box": [
+    644,
+    563,
+    685,
+    605
+   ]
+  },
+  "rug_medium": {
+   "size": [
+    28,
+    28
+   ],
+   "tileset_box": [
+    698,
+    570,
+    726,
+    598
+   ]
+  },
+  "rug_small": {
+   "size": [
+    18,
+    18
+   ],
+   "tileset_box": [
+    751,
+    575,
+    769,
+    593
+   ]
+  },
+  "table_big": {
+   "size": [
+    22,
+    27
+   ],
+   "tileset_box": [
+    797,
+    574,
+    819,
+    601
+   ]
+  },
+  "counter_a": {
+   "size": [
+    16,
+    27
+   ],
+   "tileset_box": [
+    736,
+    192,
+    752,
+    224
+   ]
+  },
+  "counter_b": {
+   "size": [
+    16,
+    25
+   ],
+   "tileset_box": [
+    752,
+    192,
+    768,
+    224
+   ]
+  },
+  "counter_top": {
+   "size": [
+    16,
+    8
+   ],
+   "tileset_box": [
+    720,
+    192,
+    736,
+    208
+   ]
+  },
+  "crate_tall": {
+   "size": [
+    16,
+    36
+   ],
+   "tileset_box": [
+    568,
+    144,
+    584,
+    180
+   ]
+  },
+  "crate_pair": {
+   "size": [
+    16,
+    28
+   ],
+   "tileset_box": [
+    600,
+    152,
+    616,
+    180
+   ]
+  },
+  "crates_wide": {
+   "size": [
+    32,
+    32
+   ],
+   "tileset_box": [
+    624,
+    144,
+    656,
+    176
+   ]
+  },
+  "ladder": {
+   "size": [
+    16,
+    26
+   ],
+   "tileset_box": [
+    672,
+    176,
+    688,
+    224
+   ]
+  },
+  "sword_ground": {
+   "size": [
+    10,
+    11
+   ],
+   "tileset_box": [
+    579,
+    259,
+    589,
+    270
+   ]
+  },
+  "barrel_small": {
+   "size": [
+    11,
+    11
+   ],
+   "tileset_box": [
+    595,
+    260,
+    606,
+    271
+   ]
+  },
+  "barrel_water": {
+   "size": [
+    13,
+    16
+   ],
+   "tileset_box": [
+    610,
+    256,
+    623,
+    272
+   ]
+  },
+  "barrel": {
+   "size": [
+    13,
+    16
+   ],
+   "tileset_box": [
+    626,
+    256,
+    639,
+    272
+   ]
+  },
+  "barrel_open": {
+   "size": [
+    13,
+    16
+   ],
+   "tileset_box": [
+    642,
+    256,
+    655,
+    272
+   ]
+  },
+  "barrel_swords": {
+   "size": [
+    13,
+    20
+   ],
+   "tileset_box": [
+    658,
+    252,
+    671,
+    272
+   ]
+  },
+  "trough": {
+   "size": [
+    29,
+    17
+   ],
+   "tileset_box": [
+    595,
+    271,
+    624,
+    288
+   ]
+  },
+  "anvil": {
+   "size": [
+    26,
+    17
+   ],
+   "tileset_box": [
+    596,
+    287,
+    622,
+    304
+   ]
+  },
+  "forge": {
+   "size": [
+    21,
+    32
+   ],
+   "tileset_box": [
+    628,
+    271,
+    649,
+    303
+   ]
+  },
+  "forge_b": {
+   "size": [
+    16,
+    27
+   ],
+   "tileset_box": [
+    666,
+    274,
+    682,
+    301
+   ]
+  },
+  "well": {
+   "size": [
+    20,
+    25
+   ],
+   "tileset_box": [
+    598,
+    311,
+    618,
+    336
+   ]
+  },
+  "bucket": {
+   "size": [
+    11,
+    13
+   ],
+   "tileset_box": [
+    627,
+    322,
+    638,
+    335
+   ]
+  },
+  "well_covered": {
+   "size": [
+    20,
+    40
+   ],
+   "tileset_box": [
+    646,
+    307,
+    666,
+    347
+   ]
+  },
+  "campfire": {
+   "size": [
+    23,
+    20
+   ],
+   "tileset_box": [
+    596,
+    343,
+    619,
+    363
+   ]
+  },
+  "statue": {
+   "size": [
+    32,
+    55
+   ],
+   "tileset_box": [
+    704,
+    288,
+    736,
+    352
+   ]
+  },
+  "pedestal": {
+   "size": [
+    32,
+    40
+   ],
+   "tileset_box": [
+    736,
+    304,
+    768,
+    352
+   ]
+  },
+  "stump": {
+   "size": [
+    17,
+    14
+   ],
+   "tileset_box": [
+    511,
+    81,
+    528,
+    95
+   ]
+  },
+  "rock_big": {
+   "size": [
+    14,
+    10
+   ],
+   "tileset_box": [
+    497,
+    66,
+    511,
+    76
+   ]
+  },
+  "bush_round": {
+   "size": [
+    24,
+    21
+   ],
+   "tileset_box": [
+    788,
+    22,
+    812,
+    43
+   ]
+  },
+  "bush_berry_red": {
+   "size": [
+    24,
+    21
+   ],
+   "tileset_box": [
+    788,
+    54,
+    812,
+    75
+   ]
+  },
+  "bush_berry_orange": {
+   "size": [
+    24,
+    21
+   ],
+   "tileset_box": [
+    788,
+    86,
+    812,
+    107
+   ]
+  },
+  "bush_small": {
+   "size": [
+    16,
+    15
+   ],
+   "tileset_box": [
+    816,
+    65,
+    832,
+    80
+   ]
+  },
+  "pine_small": {
+   "size": [
+    14,
+    35
+   ],
+   "tileset_box": [
+    833,
+    61,
+    847,
+    96
+   ]
+  },
+  "sign_post": {
+   "size": [
+    12,
+    22
+   ],
+   "tileset_box": [
+    690,
+    158,
+    702,
+    180
+   ]
+  },
+  "sign_board": {
+   "size": [
+    18,
+    13
+   ],
+   "tileset_box": [
+    720,
+    160,
+    752,
+    176
+   ]
+  },
+  "berry_bush_small": {
+   "size": [
+    6,
+    5
+   ],
+   "tileset_box": [
+    775,
+    41,
+    781,
+    46
+   ]
+  },
+  "mushroom_pair": {
+   "size": [
+    10,
+    12
+   ],
+   "tileset_box": [
+    785,
+    116,
+    795,
+    128
+   ]
+  },
+  "flower_blue": {
+   "size": [
+    7,
+    8
+   ],
+   "tileset_box": [
+    552,
+    19,
+    559,
+    27
+   ]
+  },
+  "flower_red": {
+   "size": [
+    7,
+    8
+   ],
+   "tileset_box": [
+    552,
+    35,
+    559,
+    43
+   ]
+  },
+  "flower_white": {
+   "size": [
+    11,
+    11
+   ],
+   "tileset_box": [
+    563,
+    50,
+    574,
+    61
+   ]
+  },
+  "flower_blue_small": {
+   "size": [
+    4,
+    5
+   ],
+   "tileset_box": [
+    524,
+    18,
+    528,
+    23
+   ]
+  },
+  "flower_red_small": {
+   "size": [
+    4,
+    5
+   ],
+   "tileset_box": [
+    524,
+    34,
+    528,
+    39
+   ]
+  },
+  "flower_white_small": {
+   "size": [
+    4,
+    6
+   ],
+   "tileset_box": [
+    524,
+    51,
+    528,
+    57
+   ]
+  }
+ },
+ "houses": {
+  "house_blue_big": {
+   "w": 7,
+   "h": 6,
+   "door": [
+    3,
+    5
+   ],
+   "content_bbox": [
+    8,
+    7,
+    104,
+    96
+   ]
+  },
+  "house_orange": {
+   "w": 6,
+   "h": 5,
+   "door": [
+    1,
+    4
+   ],
+   "content_bbox": [
+    8,
+    10,
+    88,
+    80
+   ]
+  },
+  "house_purple": {
+   "w": 6,
+   "h": 6,
+   "door": [
+    3,
+    5
+   ],
+   "content_bbox": [
+    8,
+    7,
+    88,
+    96
+   ]
+  },
+  "house_green_a": {
+   "w": 4,
+   "h": 4,
+   "door": [
+    2,
+    3
+   ],
+   "content_bbox": [
+    8,
+    10,
+    56,
+    64
+   ]
+  },
+  "house_red_small": {
+   "w": 4,
+   "h": 4,
+   "door": [
+    2,
+    3
+   ],
+   "content_bbox": [
+    8,
+    10,
+    56,
+    64
+   ]
+  },
+  "house_green_b": {
+   "w": 4,
+   "h": 4,
+   "door": [
+    1,
+    3
+   ],
+   "content_bbox": [
+    8,
+    10,
+    56,
+    64
+   ]
+  },
+  "house_barn": {
+   "w": 6,
+   "h": 4,
+   "door": null,
+   "content_bbox": [
+    8,
+    0,
+    88,
+    64
+   ]
+  },
+  "house_blue_tower": {
+   "w": 4,
+   "h": 5,
+   "door": [
+    1,
+    4
+   ],
+   "content_bbox": [
+    8,
+    10,
+    56,
+    80
+   ]
+  },
+  "house_blue_gable": {
+   "w": 5,
+   "h": 4,
+   "door": [
+    2,
+    3
+   ],
+   "content_bbox": [
+    8,
+    0,
+    72,
+    64
+   ]
+  },
+  "house_blue_flat": {
+   "w": 5,
+   "h": 4,
+   "door": [
+    2,
+    3
+   ],
+   "content_bbox": [
+    8,
+    10,
+    72,
+    64
+   ]
+  },
+  "house_green_flat": {
+   "w": 4,
+   "h": 4,
+   "door": [
+    2,
+    3
+   ],
+   "content_bbox": [
+    8,
+    10,
+    56,
+    64
+   ]
+  },
+  "house_red": {
+   "w": 5,
+   "h": 5,
+   "door": [
+    1,
+    4
+   ],
+   "content_bbox": [
+    8,
+    0,
+    72,
+    80
+   ]
+  },
+  "stall_white": {
+   "w": 4,
+   "h": 3,
+   "door": null,
+   "content_bbox": [
+    12,
+    14,
+    52,
+    48
+   ]
+  },
+  "stall_red": {
+   "w": 3,
+   "h": 2,
+   "door": null,
+   "content_bbox": [
+    12,
+    0,
+    36,
+    32
+   ]
+  },
+  "town_stone_mill": {
+   "w": 4,
+   "h": 12,
+   "door": null,
+   "content_bbox": [
+    7,
+    0,
+    57,
+    192
+   ]
+  },
+  "tobin_cottage": {
+   "w": 4,
+   "h": 5,
+   "door": [
+    2,
+    4
+   ],
+   "content_bbox": [
+    0,
+    1,
+    64,
+    80
+   ],
+   "footprint": [
+    [
+     0,
+     2,
+     3,
+     4
+    ]
+   ]
+  },
+  "ember_anvil_exterior": {
+   "w": 8,
+   "h": 5,
+   "door": [
+    3,
+    4
+   ],
+   "content_bbox": [
+    8,
+    2,
+    128,
+    80
+   ],
+   "footprint": [
+    [
+     0,
+     2,
+     4,
+     4
+    ],
+    [
+     5,
+     3,
+     7,
+     4
+    ]
+   ]
+  }
+ }
+}
