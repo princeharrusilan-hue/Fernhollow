@@ -43,3 +43,7 @@ Start with **[Grow a radish in three nights](docs/TUTORIAL.md)**. Change one lin
 The public edition uses portraits made from the villagers’ Sunnyside World sprites. The [credits](CREDITS.md) also acknowledge the portrait artists whose work appeared in an earlier classroom prototype.
 
 The educational purpose of this project does not grant a license to reuse everything in it. Third-party art, fonts and the engine retain their own terms.
+
+---
+
+© 2026 Prince Harry Silan and fellow contributors, each for their original work.
