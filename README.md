@@ -1,5 +1,7 @@
 # ![Fernhollow](assets/generated/title/wordmark.png)
 
+[![Sponsor via GCash](https://raw.githubusercontent.com/princeharrusilan-hue/Chestpenser/main/docs/sponsor.svg)](https://github.com/princeharrusilan-hue/Chestpenser/blob/main/SPONSOR.md)
+
 Grandpa left you a farm and five letters hidden around Fernhollow. Name your farm, grow crops through spring and autumn, and get to know the people who remember him. On Autumn 7, join the town in Founder’s Square for the Lantern Fair.
 
 We built this **2D farming RPG in Godot 4 and GDScript for educational purposes**. This repository is a playable tutorial from our student team. You can follow one radish from seed to sale to see how game data, artwork and save files work together.
